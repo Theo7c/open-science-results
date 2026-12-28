@@ -29,9 +29,10 @@ Lean proves the same theorem partly by another route. It proves the counting for
 
 - **Build.** A clean rebuild on 28 December 2026 passed, and the kernel checker replayed all 25 modules in `DHEQ/`. The final theorems use only Lean's standard axioms (`propext`, `Classical.choice`, `Quot.sound`). The log, with the hash of each `.lean` file, is [clean-build.txt](clean-build.txt).
 - **Statements.** Two AI models compared the statements and definitions with the written theorem. They did not read the Lean proofs or run Lean.
-  - Claude Sonnet 5.6: matches, with notes, for `main` and `main_step7`. It asked for claim 5 as a final theorem. `models_agree` was added after that, so Claude has not checked it.
+  - Claude Sonnet 5.6: matches, with notes, for `main` and `main_step7`. It asked for claim 5 as a final theorem. `models_agree` was added after that, so this check does not cover it.
   - Gemini Helium: matches, with notes that needed no change, for all the final theorems including `models_agree`.
-- **Limits.** Neither model opened the original arXiv paper. They used a summary of the source question that an AI model wrote from the arXiv text. No human has checked the statements.
+- **Against the paper itself.** The two models above did not open the original arXiv paper; they used a summary of the source question that an AI model wrote from the arXiv text. Before release, two AI readers compared the paper (v3, Conjecture 2 and the remark on independence) directly with `Defs.lean` and `Main.lean`: Claude Opus 5.6, and a separate AI agent that handles publication (its model is not recorded). Both found that they match, with the density read at each fixed t. Neither rebuilt Lean.
+- **Limits.** These are AI checks, not peer review. No human has checked the statements.
 
 ## Build it again
 
