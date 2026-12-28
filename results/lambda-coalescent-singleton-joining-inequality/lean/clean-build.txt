@@ -1,0 +1,42 @@
+result LCOAL commit dd35f6a4596f69e7f2cb1f0a878e89f7de109cbb
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+0921faecf157bc7c5b814cd14072f7ba38e375e12b1df1ab7901dcc837c9aed3  ./LCOAL/Part.lean
+3ee3fa1ef5ea717ae2fcc8e9d6383cfd29dbd595b73807dc3dce6420dee6c90b  ./LCOAL/Main.lean
+15010ad6c2285047f0a9a20b0d548d66a615310b3a3c2fe746a166836ed10b57  ./LCOAL/Ineq.lean
+5e7f2c7d4778a9d55bd27605e5d4d19c8dd961711e02f574f3bd63e936ac978f  ./LCOAL/Bridge.lean
+cfc4970eb93a67c6d0f74ec38a78c96571bd6a9e22366225f09440adfbaa14e1  ./LCOAL/Bridge2.lean
+c2ae35eb33db71b004aed558178fc0fc098ae4385394f933307c82f389056007  ./LCOAL/Kingman.lean
+f2e023883d15300d853ffceeec2eba7227517d0f917e7e9870300367709e6d40  ./LCOAL/Rate.lean
+8520c32015b3d85b5f7f3fa4d6097dab36d1b800a5e0bd44bb6f2b0347b08304  ./LCOAL/Eppf.lean
+1cfc074c1e91f9594228c4682d79a1e123d33e00560de34272af00c599dfc7bd  ./LCOAL/Consist.lean
+d1d4dad2207cfa42a8f7aed3118edff99422293be3f12eb401804095203956cb  ./LCOAL/Defs.lean
+dd8e4b482bda6c39be071acfa18d2af1ced30f2fa42f8e344a5f1964adfcefec  ./LCOAL/Strict.lean
+379acc7c585aee172d85034f1893867c1e513347c0941bb670717f1eb7d2ea71  ./LCOAL.lean
+⚠ [8926/8936] Built LCOAL.Eppf (4.0s)
+warning: LCOAL/Eppf.lean:125:45: `if_neg` has been deprecated: Use `ite_eq_right` instead
+⚠ [8928/8936] Built LCOAL.Ineq (8.8s)
+warning: LCOAL/Ineq.lean:109:20: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: LCOAL/Ineq.lean:206:19: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: LCOAL/Ineq.lean:221:0: automatically included section variable(s) unused in theorem `LCOAL.DD_step`:
+  [IsFiniteMeasure Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [IsFiniteMeasure Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+ℹ [8934/8936] Built LCOAL.Main (4.2s)
+info: LCOAL/Main.lean:125:0: 'LCOAL.lcoal_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8936 jobs).
+lake build exit 0
+kernel replay LCOAL.Bridge2 exit 0
+kernel replay LCOAL.Bridge exit 0
+kernel replay LCOAL.Consist exit 0
+kernel replay LCOAL.Defs exit 0
+kernel replay LCOAL.Eppf exit 0
+kernel replay LCOAL.Ineq exit 0
+kernel replay LCOAL.Kingman exit 0
+kernel replay LCOAL.Main exit 0
+kernel replay LCOAL.Part exit 0
+kernel replay LCOAL.Rate exit 0
+kernel replay LCOAL.Strict exit 0
+overall exit 0

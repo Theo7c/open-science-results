@@ -1,6 +1,6 @@
 # Joining a block versus joining a singleton in Λ-coalescent allelic partitions
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof. The inequality and the equality case are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the published question. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -29,6 +29,7 @@ Both sides are written with the sampling recursion for the partition probabiliti
 ## Files
 
 - [proof.md](proof.md): the proof, with labels.
+- [lean/](lean/README.md): the Lean proof, what it covers and what it leaves out (it models the process by its order of events, shifts n by one, and does not include the by-product lemma above), and how to build it.
 - `checks/`: exact and numerical checks, independent of the written argument. `exact.py` computes the partition probabilities exactly (rational arithmetic) from the recursion. `baseline.py` reproduces the source's 3633/2554, Ewens equality and the Bolthausen-Sznitman ratios for small n. `direct.py` is a second code path, a Markov chain on labelled lineages with no shared code, which matches the recursion on all 203 partitions of a 6-element set. `verify.py` checks the lemma, the theorem and both exact expansions used in the proof for n ≤ 11, for 8 measures Λ and 3 values of θ that were not used to find the proof. `search.py` and `search2.py` are floating-point searches for violations (748,000 cases for n ≤ 12 and 2,472,000 for n ≤ 15; none found). Outputs are the `out_*.txt` files (Python 3.12.5, NumPy 2.3.5; seeds are given on the command lines below).
 
 ## Run the checks again
