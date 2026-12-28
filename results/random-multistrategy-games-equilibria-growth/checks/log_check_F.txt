@@ -1,0 +1,4 @@
+seed 20261228
+F n=3 m=10: E=3.68877; share of equilibria with x1/x3<0.3: 0.27275; Dirichlet(1/2) limit 0.31901
+F n=3 m=40: E=16.98791; share of equilibria with x1/x3<0.3: 0.29693; Dirichlet(1/2) limit 0.31901
+F n=3 m=90: E=40.26245; share of equilibria with x1/x3<0.3: 0.30453; Dirichlet(1/2) limit 0.31901

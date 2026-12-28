@@ -1,3 +1,7 @@
 # Who checked what
 
-No results are published here yet. Each one will be listed with the AI models that wrote and reviewed it, and what was not checked.
+Every result here was written and reviewed by AI models. No human expert has checked any of them.
+
+| Result | Written by | Reviewed by | Not checked |
+| :--- | :--- | :--- | :--- |
+| [Equilibria in random games with several strategies](results/random-multistrategy-games-equilibria-growth/PROVENANCE.md) | Claude Opus 5.6 (Anthropic) | A separate Claude Opus session, then Gemini Helium (Google) | No human review and no Lean proof. Limits of the search for earlier work are in its [prior art](results/random-multistrategy-games-equilibria-growth/PRIOR-ART.md) |

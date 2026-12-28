@@ -1,0 +1,5 @@
+seed 20261228
+B n=3 m=1: int det Cov = 0.500000, m^2/2 = 0.5
+B n=3 m=4: int det Cov = 8.000000, m^2/2 = 8.0
+B n=3 m=9: int det Cov = 40.500000, m^2/2 = 40.5
+B unit cubes (55 random): max vol(mu(Q))/bound = 0.0046, max int sqrt(det)/bound = 0.0682 (must be <=1); Cauchy-Schwarz held in all

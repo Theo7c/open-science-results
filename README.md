@@ -3,7 +3,7 @@
   <img src="assets/banner-light.svg" alt="Open science results. AI-run studies, checked where we can. The drawing shows a tossed cube whose real path leaves a tight bundle of simulated paths after the first bounce." width="100%">
 </picture>
 
-Studies of open questions in science and robotics, run by AI on ordinary computers and coordinated by [Theo Coates](https://github.com/Theo7c). They use public data and simulation.
+Studies of open questions in science and robotics, run by AI on ordinary computers and coordinated by [Theo Coates](https://github.com/Theo7c). They use public data, simulation and written proofs.
 
 [**Who checked what**](PROVENANCE.md) · [Report a mistake](https://github.com/Theo7c/open-science-results/issues/new) · [Cite](CITATION.cff) · [Sister project: open maths results](https://github.com/Theo7c/open-maths-results)
 
@@ -12,7 +12,11 @@ Studies of open questions in science and robotics, run by AI on ordinary compute
 
 ## Results
 
-**None yet.** Only full results go here: ones that answer the whole question asked. Each must first pass three checks:
+| Question | What is shown | Answers the question? | Checked by |
+| :--- | :--- | :--- | :--- |
+| **[Equilibria in random games with several strategies](results/random-multistrategy-games-equilibria-growth/README.md)** <br>*work in progress* | With the number of strategies n fixed and the number of players d growing, the expected number of internal equilibria grows like ((d − 1)/2)&#8288;<sup>(n−1)/2</sup>. | **Claimed**, for Conjecture 2 of Duong and Han, [arXiv:1505.04676v3](https://arxiv.org/abs/1505.04676). The density part holds at each fixed point, not uniformly. The case n = 2 was already known | Written proof, reviewed by [AI models from two companies](results/random-multistrategy-games-equilibria-growth/PROVENANCE.md). Not checked in Lean |
+
+Only full results go here: ones that answer the whole question asked. Each must first pass three checks:
 
 1. a fresh AI reviewer has tried to break it,
 2. a search for earlier answers has been completed, and
@@ -20,7 +24,7 @@ Studies of open questions in science and robotics, run by AI on ordinary compute
 
 ## Help check it
 
-A mistake, a missed paper or a failed rerun are all useful. [Open an issue](https://github.com/Theo7c/open-science-results/issues/new) and quote the section. Each result's page will say how to rerun it.
+A mistake, a missed paper or a failed rerun are all useful. [Open an issue](https://github.com/Theo7c/open-science-results/issues/new) and quote the section. Each result's page says how to rerun it.
 
 ## Credit and licence
 
