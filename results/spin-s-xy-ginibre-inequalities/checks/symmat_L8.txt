@@ -1,0 +1,5 @@
+S=1/2 L=8 words=65536 K2 mismatches=0 K3 violations=0 negative=0 t=0.0s
+S=2/2 L=8 words=65536 K2 mismatches=0 K3 violations=0 negative=0 t=0.1s
+S=3/2 L=8 words=65536 K2 mismatches=0 K3 violations=0 negative=0 t=0.1s
+S=4/2 L=8 words=65536 K2 mismatches=0 K3 violations=0 negative=0 t=0.3s
+S=5/2 L=8 words=65536 K2 mismatches=0 K3 violations=0 negative=0 t=0.7s

@@ -1,0 +1,4 @@
+S=1/2 L<=6 cyclic classes=1016 K2 mismatches=0 K3 violations=0 negative=0
+S=2/2 L<=6 cyclic classes=1016 K2 mismatches=0 K3 violations=0 negative=0
+S=3/2 L<=6 cyclic classes=1016 K2 mismatches=0 K3 violations=0 negative=0
+S=4/2 L<=5 cyclic classes=316 K2 mismatches=0 K3 violations=0 negative=0

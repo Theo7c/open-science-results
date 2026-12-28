@@ -1,0 +1,2 @@
+spin 1/2 literal: Tr X+Z+X-Z- = -16
+Pearce-Monroe order (x-difference = -X-): Tr X+Z+(-X-)Z- = 16

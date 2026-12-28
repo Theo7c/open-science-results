@@ -1,0 +1,6 @@
+dims=(3,) models=60 min(11)=2.983e-04 max(13)=1.730e-16
+dims=(3, 3) models=60 min(11)=-1.804e-16 max(13)=2.333e-16
+dims=(4, 4) models=60 min(11)=-3.558e-16 max(13)=2.068e-15
+dims=(5, 5) models=60 min(11)=-6.724e-16 max(13)=2.577e-15
+dims=(2, 3, 4) models=60 min(11)=-1.867e-16 max(13)=2.653e-16
+dims=(3, 3, 3) models=60 min(11)=-8.929e-17 max(13)=1.072e-15

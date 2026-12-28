@@ -1,0 +1,7 @@
+dims=(3,) powers<=3 models=40 pairs=1080 min(11)=-6.523e-17 max(13)=8.229e-17
+dims=(4,) powers<=3 models=40 pairs=1080 min(11)=-2.794e-17 max(13)=2.487e-17
+dims=(3, 3) powers<=3 models=40 pairs=7680 min(11)=-2.326e-17 max(13)=1.755e-16
+dims=(3, 4) powers<=3 models=40 pairs=7680 min(11)=4.710e-11 max(13)=-3.169e-11
+dims=(4, 5) powers<=3 models=40 pairs=7680 min(11)=2.056e-17 max(13)=5.103e-17
+dims=(2, 3, 4) powers<=3 models=40 pairs=7680 min(11)=-3.331e-16 max(13)=4.441e-16
+dims=(3, 3, 3) powers<=3 models=40 pairs=7680 min(11)=-9.463e-17 max(13)=1.427e-16
