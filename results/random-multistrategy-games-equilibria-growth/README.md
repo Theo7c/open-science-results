@@ -1,6 +1,6 @@
 # Growth of the expected number of internal equilibria in random multi-strategy games
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed or Lean-verified; novelty and priority are not established. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. The five claims below are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the written theorem. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -18,11 +18,12 @@ The number of strategies n ≥ 2 is fixed and the number of players d grows. For
 
 ## What is not claimed
 
-An explicit c_n, a rate of convergence, n growing with d, non-Gaussian payoffs, and variance or limit laws for the number of equilibria. Cited, not re-proved here: the Edelman-Kostlan form of the Kac-Rice formula, and the classical local limit theorem and central limit theorem for the multinomial distribution.
+An explicit c_n, a rate of convergence, n growing with d, non-Gaussian payoffs, and variance or limit laws for the number of equilibria. The written proof cites, without proving, the Edelman-Kostlan form of the Kac-Rice formula and the classical local limit theorem and central limit theorem for the multinomial distribution. The Lean proof assumes none of these.
 
 ## Files
 
 - [proof.md](proof.md): the proof, step by step, with labels and credits.
+- [lean/](lean/README.md): the Lean proof, which theorem covers which claim, what it leaves out, and how to build it.
 - `checks/`: numerical checks, independent of the proof. `kr.py` computes E(n,d) by quadrature of the Kac-Rice integral; `checks.py A|B|C|D|F` tests the lemmas; `mc_remark3.py` counts roots directly for independent and dependent payoffs; `neighbour.py` tests the explanation of the constant on a neighbouring ensemble. Outputs are the `log_*.txt` files (Python 3.12.5, NumPy 2.3.5; seeds in the scripts). They reproduce the source's Table 1 (n = 3, d = 2..5) and give E(3,401)/400 = 0.4737, rising towards the limit 0.5.
 
 ## Run the checks again

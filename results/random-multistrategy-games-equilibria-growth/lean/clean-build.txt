@@ -1,0 +1,254 @@
+result DHEQ commit 28e5bc8a4b2c19a4d13162cf4e649eb5f0731f72
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+8422eff7af1c8f58127412880a7a1b13c6cdab8337e8eb3d7e345859ef8efeb0  ./DHEQ.lean
+09243c9a4992d542d1f307549cc0316a1ef47a8938cf4fcdf1b103df580b3a75  ./DHEQ/Four.lean
+4a2ac04e20a6cf8ce722bc488650fe2d97750affabca07556408004f2f55548e  ./DHEQ/Weights.lean
+885fbee62dcc67651a51f50e59b13360a0d72fddae5e6c52a9e269f6be8d8915  ./DHEQ/Main.lean
+ee5a12a0bc43de1953d7f317d6c5b3cbce737fbd13e8e5214e07519310d58529  ./DHEQ/Mean.lean
+1117db9cb223cef6cedbd2115fd6b7dcb3ccc44ae16e81f7aa875bea4c87f636  ./DHEQ/Limit.lean
+d38d13a1b3dce375f6f2fed280df5bf698b95fd3887569fb0c84568a33dce7e3  ./DHEQ/Row.lean
+26cb49222efa54433ac1addb3fa12d463dd04bff1ffd9b6172e89ca97fe06b60  ./DHEQ/Exp.lean
+66861be621a9bc4728f52d23ebaf125a938a94ae8e7a9dc7f7c419d3c428e1ca  ./DHEQ/LimCov.lean
+81d276e3b0871b53c878cfd48b254ed321cc1bde5703e0dd6461d72dca939efe  ./DHEQ/Box.lean
+7ee775d821e1c4e2d0910291c42a3bd1a024d4d83dde8452528c727dedc53143  ./DHEQ/Area.lean
+51780f388d0ee5348cd3166a5ee0f2f2cc73a8aeb007e7258a7709633d227ef5  ./DHEQ/Parts.lean
+d8a25aebe5eab914f4f0f219c4b16deb1457c644d9409e717ef9f96da202fb6c  ./DHEQ/ByParts.lean
+260f715c082cc8e099f968cb18a6b65f0a82f48446f7567f7f59eab205e84ed6  ./DHEQ/Count.lean
+a5385eaf4992d52679beba8f14353081715a61b2d62871a975b01d0a9e9bd653  ./DHEQ/Kac.lean
+ec5ee21d19432fb7d5f74c62eaaf66aa70cab92618e3333378c511d6baf7f067  ./DHEQ/GammaInt.lean
+e56483f920feed30c1bf2501b55ff257f8fcedbbe5580df94f085b1f73eb03ea  ./DHEQ/CubeBd.lean
+bd713fa82e99d96ddd0d096845dbf37fa0efa3a6c320d9773ada59b88823f4f2  ./DHEQ/Step7.lean
+adf1eb4376731a3167e3e422373b1dd554c36d64103a49cd049bef56f8b84584  ./DHEQ/Kappa.lean
+62c4a95c775683913ae29766cf832e245361522643506690e4009a866d9a8e62  ./DHEQ/ModelB.lean
+998a8fdbda4529d03abf05ebba856a2bdb9e61339aa6e493d379b9c493fb5efc  ./DHEQ/KacA.lean
+a4e10987bcbdd482f3b0bf5781fc5f5a38706450c9f42493a096a813bd41b924  ./DHEQ/Defs.lean
+cadbfb43b1cb47d7a9be895d2947fd92e7163b0acc790943e9b4944e9dcb8574  ./DHEQ/Var.lean
+12dd96fbd3eca364e06919b4cfa936f477266c1a6d48b59116a5a02d381ce85f  ./DHEQ/Gauss.lean
+352d7663c0970e4eb69fd24d97a65f26d931bdd115b87f0030f50d0ff4cce2fe  ./DHEQ/Freq.lean
+148de252ef7ebfd1886793e2f49905dc6683869c09ecabd040ce50ccb71f430d  ./DHEQ/Laplace.lean
+⚠ [8929/8950] Built DHEQ.Exp (11s)
+warning: DHEQ/Exp.lean:22:0: automatically included section variable(s) unused in theorem `DHEQ.Wt_pos`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/Exp.lean:34:0: automatically included section variable(s) unused in theorem `DHEQ.Wt_deriv`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/Exp.lean:39:0: automatically included section variable(s) unused in theorem `DHEQ.Wt_contDiff`:
+  [Fintype ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/Exp.lean:189:71: This simp argument is unused:
+  one_mul
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.mul_apply, mul_one, ENNReal.one_rpow, lintegral_const, Measure.restrict_apply_univ, h1] at h
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8932/8950] Built DHEQ.ModelB (8.5s)
+warning: DHEQ/ModelB.lean:23:0: automatically included section variable(s) unused in theorem `DHEQ.lm_apply`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/ModelB.lean:71:36: `if_false` has been deprecated: Use `ite_false` instead
+warning: DHEQ/ModelB.lean:71:46: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/ModelB.lean:75:57: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/ModelB.lean:91:81: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/ModelB.lean:96:26: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/ModelB.lean:97:28: `if_false` has been deprecated: Use `ite_false` instead
+warning: DHEQ/ModelB.lean:119:25: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/ModelB.lean:130:0: automatically included section variable(s) unused in theorem `DHEQ.lm_inj`:
+  [DecidableEq ι]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq ι] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/ModelB.lean:189:81: `if_true` has been deprecated: Use `ite_true` instead
+⚠ [8933/8950] Built DHEQ.Row (8.0s)
+warning: DHEQ/Row.lean:19:47: This simp argument is unused:
+  mul_left_comm
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [mul_apply, dotProduct, Finset.mul_sum]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Row.lean:24:69: Variable name `i` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _i
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8934/8950] Built DHEQ.Weights (6.9s)
+warning: DHEQ/Weights.lean:51:26: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ak, k0, (Fin.castSucc_lt_last j).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Weights.lean:56:14: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [k0, (Fin.castSucc_lt_last _).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Weights.lean:68:23: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/Weights.lean:74:82: `if_false` has been deprecated: Use `ite_false` instead
+⚠ [8937/8950] Built DHEQ.Mean (6.0s)
+warning: DHEQ/Mean.lean:13:68: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Mean.lean:71:59: `if_pos` has been deprecated: Use `ite_eq_left` instead
+⚠ [8939/8950] Built DHEQ.Kac (10s)
+warning: DHEQ/Kac.lean:41:0: automatically included section variable(s) unused in theorem `DHEQ.ft_cd`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/Kac.lean:45:0: automatically included section variable(s) unused in theorem `DHEQ.ft_deriv`:
+  [Fintype κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+warning: DHEQ/Kac.lean:63:0: automatically included section variable(s) unused in theorem `DHEQ.Phi_det`:
+  [DecidableEq κ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq κ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8941/8950] Built DHEQ.Limit (6.9s)
+warning: DHEQ/Limit.lean:135:4: Try this: 
+  haveI̵
+
+The goal is a proposition, so `have` is preferred over `haveI`.
+The difference between `have` and `haveI` is that `haveI` inlines the value.
+But this is not relevant for proofs because of proof irrelevance.
+
+Note: This linter can be disabled with `set_option linter.style.haveILetI false`
+⚠ [8942/8950] Built DHEQ.KacA (16s)
+warning: DHEQ/KacA.lean:66:21: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+⚠ [8943/8950] Built DHEQ.Var (5.5s)
+warning: DHEQ/Var.lean:30:47: Variable name `t` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _t
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8944/8950] Built DHEQ.Freq (4.3s)
+warning: DHEQ/Freq.lean:29:79: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/Freq.lean:38:81: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/Freq.lean:45:24: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/Freq.lean:46:18: `if_false` has been deprecated: Use `ite_false` instead
+warning: DHEQ/Freq.lean:75:8: This simp argument is unused:
+  smul_mulVec
+
+Hint: Omit it from the simp argument list.
+  [apply] simp
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8945/8950] Built DHEQ.Count (7.5s)
+warning: DHEQ/Count.lean:14:57: Variable name `z` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+warning: DHEQ/Count.lean:14:59: Variable name `z'` is not explicitly referenced.
+
+Hint: The binding can be removed (if unused) or named `_` (if used implicitly). Alternatively, prefix the name with `_` to silence this warning:
+  [apply] _z'
+
+Note: This linter can be disabled with `set_option linter.unusedVariables false`
+⚠ [8947/8950] Built DHEQ.Step7 (10s)
+warning: DHEQ/Step7.lean:47:53: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp +contextual
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Step7.lean:61:8: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:69:53: `if_true` has been deprecated: Use `ite_true` instead
+warning: DHEQ/Step7.lean:72:18: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [up, k0, (Fin.castSucc_lt_last _).ne']
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Step7.lean:80:54: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [k0, (Fin.castSucc_lt_last _).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Step7.lean:124:14: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Step7.lean:124:25: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Step7.lean:124:48: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Step7.lean:127:14: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:127:25: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:131:12: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:134:27: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:149:10: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Step7.lean:149:21: `if_pos` has been deprecated: Use `ite_eq_left` instead
+warning: DHEQ/Step7.lean:151:10: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:151:21: `if_neg` has been deprecated: Use `ite_eq_right` instead
+warning: DHEQ/Step7.lean:149:54: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [hu, k0, (Fin.castSucc_lt_last _).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: DHEQ/Step7.lean:159:27: This simp argument is unused:
+  Pi.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [k0, (Fin.castSucc_lt_last _).ne]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8948/8950] Built DHEQ.Main (3.8s)
+info: DHEQ/Main.lean:70:0: 'DHEQ.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DHEQ/Main.lean:71:0: 'DHEQ.main_step7' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DHEQ/Main.lean:72:0: 'DHEQ.models_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: DHEQ/Main.lean:73:0: 'DHEQ.equilibria_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8950 jobs).
+lake build exit 0
+kernel replay DHEQ.Area exit 0
+kernel replay DHEQ.Box exit 0
+kernel replay DHEQ.ByParts exit 0
+kernel replay DHEQ.Count exit 0
+kernel replay DHEQ.CubeBd exit 0
+kernel replay DHEQ.Defs exit 0
+kernel replay DHEQ.Exp exit 0
+kernel replay DHEQ.Four exit 0
+kernel replay DHEQ.Freq exit 0
+kernel replay DHEQ.GammaInt exit 0
+kernel replay DHEQ.Gauss exit 0
+kernel replay DHEQ.KacA exit 0
+kernel replay DHEQ.Kac exit 0
+kernel replay DHEQ.Kappa exit 0
+kernel replay DHEQ.Laplace exit 0
+kernel replay DHEQ.LimCov exit 0
+kernel replay DHEQ.Limit exit 0
+kernel replay DHEQ.Main exit 0
+kernel replay DHEQ.Mean exit 0
+kernel replay DHEQ.ModelB exit 0
+kernel replay DHEQ.Parts exit 0
+kernel replay DHEQ.Row exit 0
+kernel replay DHEQ.Step7 exit 0
+kernel replay DHEQ.Var exit 0
+kernel replay DHEQ.Weights exit 0
+overall exit 0

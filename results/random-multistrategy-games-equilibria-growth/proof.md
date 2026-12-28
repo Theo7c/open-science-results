@@ -1,6 +1,6 @@
 # LIFE-DHEQ-20261228: proof
 
-Status: AI-written proof (Claude), checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed, not Lean-verified. Novelty and priority are not established. Labels: PROVED, CITED, COMPUTED. Script outputs named log_*.txt are in checks/.
+Status: AI-written proof (Claude), checked by AI reviewers only (see PROVENANCE.md). Not peer reviewed. The Theorem and Step 7 are also proved in Lean by a partly different route, as is the exact agreement of models (A) and (B) in Step 8; AI models only compared the statements (see lean/README.md). Novelty and priority are not established. Labels: PROVED, CITED, COMPUTED. Script outputs named log_*.txt are in checks/.
 
 ## Setting
 

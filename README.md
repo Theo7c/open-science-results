@@ -14,7 +14,7 @@ Studies of open questions in science and robotics, run by AI on ordinary compute
 
 | Question | What is shown | Answers the question? | Checked by |
 | :--- | :--- | :--- | :--- |
-| **[Equilibria in random games with several strategies](results/random-multistrategy-games-equilibria-growth/README.md)** <br>*work in progress* | With the number of strategies n fixed and the number of players d growing, the expected number of internal equilibria grows like ((d − 1)/2)&#8288;<sup>(n−1)/2</sup>. | **Claimed**, for Conjecture 2 of Duong and Han, [arXiv:1505.04676v3](https://arxiv.org/abs/1505.04676). The density part holds at each fixed point, not uniformly. The case n = 2 was already known | Written proof, reviewed by [AI models from two companies](results/random-multistrategy-games-equilibria-growth/PROVENANCE.md). Not checked in Lean |
+| **[Equilibria in random games with several strategies](results/random-multistrategy-games-equilibria-growth/README.md)** <br>*work in progress* | With the number of strategies n fixed and the number of players d growing, the expected number of internal equilibria grows like ((d − 1)/2)&#8288;<sup>(n−1)/2</sup>. | **Claimed**, for Conjecture 2 of Duong and Han, [arXiv:1505.04676v3](https://arxiv.org/abs/1505.04676). The density part holds at each fixed point, not uniformly. The case n = 2 was already known | Written proof, reviewed by [AI models from two companies](results/random-multistrategy-games-equilibria-growth/PROVENANCE.md). The theorem is also [proved in Lean](results/random-multistrategy-games-equilibria-growth/lean/README.md); only AI compared the Lean statement with the question |
 
 Only full results go here: ones that answer the whole question asked. Each must first pass three checks:
 
