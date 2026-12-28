@@ -1,0 +1,8 @@
+p(4,2)/p(3,3) = 3633/2554 True
+Ewens equality theta 1/3 n<=10 True
+Ewens equality theta 2 n<=10 True
+Ewens equality theta 7 n<=10 True
+BS R4,R5,R6 ok True True True
+BS R4,R5,R6 ok True True True
+BS R4,R5,R6 ok True True True
+consistency True

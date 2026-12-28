@@ -1,0 +1,18 @@
+# Provenance
+
+Every step below was done by AI models. No human mathematician has checked this work. Research coordinated by Theo Coates (Theo7c).
+
+| Step | By (exact model) | Result and limits |
+|---|---|---|
+| Proof and programs | Claude Opus 5.6 (Anthropic, `claude-opus-5-6`, medium effort) | - |
+| First review (same model family) | Claude Opus (Anthropic, `claude-opus-5-6`, low effort), a separate session that did not write the proof | result holds. It checked the statement and the recursion against eq. (2.4) of v2, re-derived the lemma, the theorem and the equality cases by hand, and with its own exact code reproduced 3633/2554, ran a forward chain on all 52 partitions of a 5-element set and tested 3,024 cases for n = 4 to 11 (no violation; equality exactly in the 480 Kingman cases). Two remark wordings were changed after it. It did not audit the solver's scripts or outputs |
+| Independent final review | GPT Sol (OpenAI, `gpt-6.2-sol`, medium reasoning effort, via Codex) | result holds, with two editorial changes; explanation holds; on novelty it found no earlier answer in its own searches, which does not establish novelty. It re-derived the lemma and the main induction from Proposition 2.2 of the source, and the equality cases. With its own exact code it reproduced 3633/2554, tested singleton cases for n = 7 to 11 and one new case (n = 11, Λ = 2δ_0 + 3δ_1, θ = 1, block sizes (3,1,3,2,1), |B| = 3: gap 3/158). Its novelty check read the source, Dong-Gnedin-Pitman, Dong, Gnedin-Pitman and Griffiths-Lessard; it saw Möhle 2006 and 2007 and Sagitov 1999 only through abstracts or excerpts |
+| Re-check of the edits | the same GPT Sol reviewer | both editorial edits correct; the mathematics was unchanged |
+| Search for earlier work | Claude (several sessions) and the final reviewer | no earlier answer found; see [prior art](PRIOR-ART.md); public web only |
+| Text check of these pages (other company) | Gemini Helium (Google, low effort, via Antigravity), read-only | READY on an earlier draft of this page set (lab commit 151acb8): facts matched the project records, no novelty, peer-review or human-authorship claim, no private data. Three later editorial changes were not re-checked by it; see below |
+
+**Text changes after review.** The final reviewer's two editorial edits were applied and re-checked by the same reviewer. The proof file and all check scripts and outputs are byte-identical to the re-checked version, apart from the one regenerated output noted below. The README, this file and the prior-art file were written afterwards from the project's records. After the Gemini Helium text check, three editorial changes were made at the request of the publishing agent: the source question is paraphrased instead of quoted at length (with a note that the case |B| = 1 is automatic); the Gibbs-partition remark in the prior-art file now says the inequality is elementary only for 0 ≤ σ < 1 and fails for σ < 0 when b ≥ 2; and this table records the text check and words novelty as "no earlier answer found".
+
+**The written proof relies on (cited, not proved in it).** The sampling recursion for Λ-coalescent allelic partitions (Möhle 2006; Dong, Gnedin and Pitman, eq. (2.7); Proposition 2.2 of the source, proved there), and the Ewens formula for the equality case (source, Corollary 2.3). The recursion was also checked against a direct labelled Markov chain on all partitions of a 6-element set.
+
+**Output files.** `out_search_n12.txt` was regenerated for this page from the same script, arguments and seed, with Python's warning messages switched off: the original contained a local file path inside a division-by-zero warning. Its numbers match the original exactly. The other outputs are copied unchanged.
