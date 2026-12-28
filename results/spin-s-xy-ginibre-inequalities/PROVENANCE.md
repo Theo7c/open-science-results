@@ -1,6 +1,6 @@
 # Provenance
 
-Every step below was done by AI models. No human physicist or mathematician has checked this work, and there is no Lean proof. Research coordinated by Theo Coates (Theo7c).
+Every step below was done by AI models. No human physicist or mathematician has checked this work. There is a [Lean proof](lean/README.md), whose statements only AI models compared with the sources. Research coordinated by Theo Coates (Theo7c).
 
 | Step | By (exact model) | Result and limits |
 |---|---|---|
@@ -12,9 +12,14 @@ Every step below was done by AI models. No human physicist or mathematician has 
 | Re-check of the edits, round 1 | the same GPT Sol reviewer (low reasoning effort) | edits correct; asked for a fuller wording of Corollary C, which was applied word for word |
 | Re-check of the edits, round 2 | the same GPT Sol reviewer (low reasoning effort) | result, explanation and novelty wording hold; no further changes |
 | Search for earlier work | Claude (several sessions) and the final reviewer | no earlier proof found; see [prior art](PRIOR-ART.md) |
+| Lean proof | Claude models (Anthropic), Open Maths Lean project; Lean sources at its commit f3bb37e | a clean rebuild and a kernel replay of all 16 modules passed; standard axioms only; see [lean](lean/README.md) |
+| Lean statement check (same company) | Claude Sonnet 5.6 (Anthropic, medium effort) | matches, with notes; it read arXiv:1510.03215v3 but not Pearce and Monroe (1979) |
+| Lean statement check (other company) | Gemini Helium (Google, medium effort) | matches, with notes that needed no change; it read arXiv:1510.03215v3 and page images of Pearce and Monroe (1979) |
 
 **Text changes after review.** The proof file is the reviewed version (lab commit 234a132) with three changes, all to status wording and none to the mathematics: the opening paragraph was rewritten for this page without any novelty or priority wording and with the conjecture cited instead of quoted; a note saying who read page L176 was shortened to "(p. L176)"; and a note recording who supplied the Corollary C wording was removed. All check scripts and outputs are byte-identical to the reviewed version. The README, this file and the prior-art file were written afterwards from the project's records. A text-only check by GPT Sol (OpenAI, `gpt-6.2-sol`, low reasoning effort) asked for five edits: four were applied word for word and were not re-checked by Sol; the fifth asked to drop the sentence on rerunning the checks unless a record supported it, and the sentence was kept because the six-script rerun is recorded in the project's log. The coordinating agent (Edi) also checked the diff independently.
 
 **The written proof relies on (cited, not proved in it).** Ginibre's duplicate-variable framework and its form for the XY model in Pearce and Monroe (1979) and in Benassi, Lees and Ueltschi (Section 3); the spin-1/2 basis of Benassi, Lees and Ueltschi (eq. 3.7, Lemma 8), which was rechecked by hand.
+
+**Lean.** Inequality (8) for every spin, and the correlation inequalities and monotonicity for finite systems at positive temperature, are proved in Lean; the cited doubling reduction is proved there rather than assumed. Monotonicity is stated as an order statement, not the derivative formula, and the remark that the sign in Theorem A cannot be dropped is not in Lean. Neither statement check read the Lean proofs or ran Lean, and no human has compared the statements. The Lean files and this paragraph were added after the reviews above; proof.md, the prior-art file and the checks are unchanged. Details: [lean/README.md](lean/README.md).
 
 **Checks.** The check scripts were written by the proving model; `symmat.py` and `sym.py` share code. The reviewers wrote their own code, which is not included here. The Python and NumPy versions used for the original outputs were not recorded. For this page all six scripts were rerun with Python 3.12.5 and NumPy 2.3.5, with the arguments in the README, and gave the same output as the files here, apart from printed run times and line endings.

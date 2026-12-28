@@ -1,6 +1,6 @@
 # Ginibre-type inequalities for the spin-S quantum XY model
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof, and there is no Lean proof. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof. Inequality (8) for every spin and the finite-system correlation and monotonicity results are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the published question. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -33,6 +33,7 @@ V_S ⊗ V_S is the space of degree-2S polynomials in four variables modulo multi
 ## Files
 
 - [proof.md](proof.md): the proof, with labels.
+- [lean/](lean/README.md): the Lean proof, what it covers and what it leaves out (finite systems at positive temperature; monotonicity as an order statement, not the derivative formula; not the remark that the sign in Theorem A cannot be dropped), and how to build it.
 - `checks/`: exact and numerical checks, independent of the written argument.
   - `words.py`: exact integer traces of every word of length ≤ 12 at S = 1/2, 1, 3/2, 2. No negative trace (`words_L12.txt`; the shorter first run is `words_L10.txt`).
   - `symmat.py`: the trace identity of Lemma 1 and the inequality of Lemma 2 for every word of length 8 at S = 1/2 to 5/2. No mismatch and no violation (`symmat_L8.txt`).

@@ -1,0 +1,211 @@
+result XYGIN commit f3bb37e7157ba4988917d5479b6cec165a142354
+Lean (version 4.34.1, x86_64-unknown-linux-gnu, commit 5045d0056413266e57c625dcd7c365b10e377c52, Release)
+mathlib d13f23b723b8a846827a245b89c10fc7d3f11612
+604535c5f47923c640519250f428241e227845cdc8155c6e3aa1da09b16db6a3  ./XYGIN/Poly.lean
+aab15a498c89326b58ae50c29a5e06fe13c47716334813bb09fc76f2a8cab5cb  ./XYGIN/Main.lean
+67c0f22118aad4dc6c66176131240083af9412e1d587b5c089a20c644d1dc17d  ./XYGIN/Canon.lean
+e60fe1ce7330a4c58e32c7e4f2c7e3a7a16dcb1373d828498b0967ef318fb7ea  ./XYGIN/Rep.lean
+d0a5d630db75b389ac9b91608085f21a4ca4e01cc68af2c28a0e54dc7bb5a618  ./XYGIN/Exact.lean
+eb606f78aa475d55e49a9e4a35e85a131ab8e4b9757086e9e9f6727ca765b1fb  ./XYGIN/Tests.lean
+d08289d64fe3f2c12bb54dab155bf608e291219c0da9d2bbaa89ee4effdf2c4f  ./XYGIN/SpinRel.lean
+ac35b851b2306cf9a86448ca6b37b94c8e51d26727b4aaccd169713ace0f19cf  ./XYGIN/Pairs.lean
+b803490963d86c4b9e83bf5dad99babee6f742a1a8ec5c1789615e977648cdca  ./XYGIN/OneSpin.lean
+1edebb2fbf143bc891617aacee534a879ee7501053ffb78df7a4c0e968613495  ./XYGIN/Cone.lean
+1b718fd28931e2d0c2cab97a95e4be32f3d686e3c08695a43af8332a1109b422  ./XYGIN/Tens.lean
+4d1f262fd91600d0619f662faf7ce777a0f1e8f7c4e1bba7e9cd3d555db6d035  ./XYGIN/Gibbs.lean
+5bbf3f08b31104bd4d792ab656073e58fd779af6b29db18f2578daded8b55d60  ./XYGIN/Site.lean
+bcf3ad37eec4a07df08ab4595ba105dfd6b2288fc13c20c8c2f1b54b0f79f159  ./XYGIN/PTrace.lean
+fc13a770efaae3908f78296ab18cb3fb01129843fed67db663623ea0987d699d  ./XYGIN/Defs.lean
+802ec8de706e390620fe1cbab29043cea6334eeb326b0298aa13c68a07cf5819  ./XYGIN/RepTrace.lean
+acc3fea2710bb5a660b30de5e8c20ddda4b564a5f6830aacf5fec67d50562676  ./XYGIN.lean
+⚠ [8926/8941] Built XYGIN.Poly (4.9s)
+warning: XYGIN/Poly.lean:101:8: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+⚠ [8927/8941] Built XYGIN.Defs (4.5s)
+warning: XYGIN/Defs.lean:100:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8929/8941] Built XYGIN.PTrace (5.1s)
+warning: XYGIN/PTrace.lean:193:19: `MvPolynomial.coeff_add` has been deprecated: Use `AddMonoidAlgebra.coeff_add` instead
+
+Note: The updated constant has a different type:
+  ∀ {R : Type u_1} {M : Type u_4} [inst : Semiring R] (x y : AddMonoidAlgebra R M), (x + y).coeff = x.coeff + y.coeff
+instead of
+  ∀ {R : Type u} {σ : Type u_1} [inst : CommSemiring R] (m : σ →₀ ℕ) (p q : MvPolynomial σ R),
+    (p + q).coeff m = p.coeff m + q.coeff m
+
+Note: The updated constant is in a different namespace. Dot notation may need to be changed (e.g., from `x.coeff_add` to `AddMonoidAlgebra.coeff_add x`).
+⚠ [8930/8941] Built XYGIN.OneSpin (5.4s)
+warning: XYGIN/OneSpin.lean:72:21: This simp argument is unused:
+  Fin.zero_eta
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spin, Fin.mk_one, l0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:72:35: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spin, Fin.zero_eta, l0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:72:47: This simp argument is unused:
+  l0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spin, Fin.zero_eta, Fin.mk_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:85:12: This simp argument is unused:
+  q2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q3, h1.symm, l0, show a + 1 + 1 ≠ a by omega, show a + 1 ≠ a - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:85:16: This simp argument is unused:
+  q3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q2, h1.symm, l0, show a + 1 + 1 ≠ a by omega, show a + 1 ≠ a - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:95:21: This simp argument is unused:
+  Fin.mk_one
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spin, l0]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:95:33: This simp argument is unused:
+  l0
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [spin, Fin.mk_one]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:108:12: This simp argument is unused:
+  q2
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q3, h1.symm, l0, show a + 1 + 1 ≠ a by omega, show a + 1 ≠ a - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:108:16: This simp argument is unused:
+  q3
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q2, h1.symm, l0, show a + 1 + 1 ≠ a by omega, show a + 1 ≠ a - 1 by omega]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/OneSpin.lean:121:12: This simp argument is unused:
+  h1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [q, ← hb]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8931/8941] Built XYGIN.SpinRel (4.8s)
+warning: XYGIN/SpinRel.lean:162:60: This simp argument is unused:
+  Pi.one_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [Pi.smul_apply, smul_eq_mul]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8932/8941] Built XYGIN.Gibbs (4.3s)
+warning: XYGIN/Gibbs.lean:13:0: automatically included section variable(s) unused in theorem `XYGIN.prodOp_herm`:
+  [DecidableEq Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [DecidableEq Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8933/8941] Built XYGIN.Rep (6.0s)
+warning: XYGIN/Rep.lean:82:18: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ix, iy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/Rep.lean:101:18: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ix, iy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/Rep.lean:162:85: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [ix]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+warning: XYGIN/Rep.lean:164:85: This simp argument is unused:
+  Finsupp.single_apply
+
+Hint: Omit it from the simp argument list.
+  [apply] simp [iy]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8935/8941] Built XYGIN.Pairs (5.4s)
+warning: XYGIN/Pairs.lean:67:10: `Set.mem_setOf_eq` has been deprecated: Use `Set.mem_ofPred_eq` instead
+warning: XYGIN/Pairs.lean:63:0: automatically included section variable(s) unused in theorem `XYGIN.LG_mem`:
+  [Fintype Λ]
+  [DecidableEq Λ]
+consider restructuring your `variable` declarations so that the variables are not in scope or explicitly omit them:
+  omit [Fintype Λ] [DecidableEq Λ] in theorem ...
+
+Note: This linter can be disabled with `set_option linter.unusedSectionVars false`
+⚠ [8936/8941] Built XYGIN.Canon (6.5s)
+warning: XYGIN/Canon.lean:33:55: Used `tac1 <;> tac2` where `(tac1; tac2)` would suffice
+
+Note: This linter can be disabled with `set_option linter.unnecessarySeqFocus false`
+⚠ [8937/8941] Built XYGIN.Site (6.5s)
+warning: XYGIN/Site.lean:50:26: This simp argument is unused:
+  s1
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [s0, s2]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+⚠ [8938/8941] Built XYGIN.Tests (4.6s)
+warning: XYGIN/Tests.lean:25:64: This simp argument is unused:
+  Fin.sum_univ_two
+
+Hint: Omit it from the simp argument list.
+  [apply] simp only [List.map_cons, List.map_nil, List.prod_cons, List.prod_nil, mul_one, Letter.op, s2, Matrix.trace,
+    Matrix.diag_apply, Matrix.mul_apply, Fintype.sum_prod_type, Matrix.add_apply, Matrix.kroneckerMap_apply,
+    Matrix.smul_apply]
+
+Note: This linter can be disabled with `set_option linter.unusedSimpArgs false`
+ℹ [8939/8941] Built XYGIN.Main (5.6s)
+info: XYGIN/Main.lean:150:0: 'XYGIN.xygin_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8941 jobs).
+lake build exit 0
+kernel replay XYGIN.Canon exit 0
+kernel replay XYGIN.Cone exit 0
+kernel replay XYGIN.Defs exit 0
+kernel replay XYGIN.Exact exit 0
+kernel replay XYGIN.Gibbs exit 0
+kernel replay XYGIN.Main exit 0
+kernel replay XYGIN.OneSpin exit 0
+kernel replay XYGIN.Pairs exit 0
+kernel replay XYGIN.Poly exit 0
+kernel replay XYGIN.PTrace exit 0
+kernel replay XYGIN.Rep exit 0
+kernel replay XYGIN.RepTrace exit 0
+kernel replay XYGIN.Site exit 0
+kernel replay XYGIN.SpinRel exit 0
+kernel replay XYGIN.Tens exit 0
+kernel replay XYGIN.Tests exit 0
+overall exit 0
