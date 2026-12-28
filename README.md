@@ -26,4 +26,4 @@ A mistake, a missed paper or a failed rerun are all useful. [Open an issue](http
 
 The studies are run and reviewed by AI models. Theo Coates ([Theo7c](https://github.com/Theo7c)) coordinated the work and does not claim to have written it by hand. Data and code shared by other researchers are credited in [NOTICE.md](NOTICE.md).
 
-Text is under CC BY 4.0 and code under Apache 2.0. See [LICENSE.md](LICENSE.md).
+Where we hold the rights, original text is under CC BY 4.0 and original code under Apache 2.0. Other people's work keeps its own terms. See [LICENSE.md](LICENSE.md).
