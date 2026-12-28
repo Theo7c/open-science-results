@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "If you use these notes, please cite this repository and credit Theo Coates (Theo7c) as research coordinator. The studies are AI-generated and have not been peer reviewed."
+title: "Open science results: AI-run studies"
+authors:
+  - family-names: "Coates"
+    given-names: "Theo"
+    alias: "Theo7c"
+repository-code: "https://github.com/Theo7c/open-science-results"
+type: software
+abstract: "AI-run studies of open questions in science and robotics, coordinated by Theo Coates (Theo7c). No human expert has reviewed them and no novelty is claimed."
