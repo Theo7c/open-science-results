@@ -26,7 +26,7 @@ Six results, plus a proof of one already-known trend (row 7). The order is our o
 | 6 | [Mean-field neuron stationary laws](results/mean-field-neuron-two-stationary-laws/README.md) | Altamirano, Cortez, Jonckheere and Leskelä, [arXiv:2108.06386v1](https://arxiv.org/abs/2108.06386), Remark 3.5 | For θ>1, exactly two finite-mean stationary laws; positive finite-mean starts converge to the nonzero law, conditional on an existence lemma. | Full claim (finite-mean starts) · WIP | None (written proof only)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/mean-field-neuron-two-stationary-laws/PROVENANCE.md)) |
 | 7 | [Love numbers of Newtonian polytropes](results/newtonian-polytrope-love-number-monotonicity/README.md) | Yip and Leung, [arXiv:1709.02469v1](https://arxiv.org/abs/1709.02469v1), section 7.4 (an observation, not a conjecture) | For Newtonian polytropes (0≤n<5, l≥2), the tidal constant falls as n rises; trend known since 1955. | Proof of a known trend; not a new result · WIP | None (short written proof)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/newtonian-polytrope-love-number-monotonicity/PROVENANCE.md)) |
 
-Rows 1 to 6 are full results: ones that answer the whole question asked. Row 7 is kept at the bottom because its conclusion was already known. Each entry must first pass three checks:
+Rows 1 to 6 claim an answer to the question asked, with the limits shown in each row; row 4 covers long rivers only. Row 7 is kept at the bottom because its conclusion was already known. Each entry must first pass three checks:
 
 1. a fresh AI reviewer has tried to break it,
 2. a search for earlier answers has been completed, and
