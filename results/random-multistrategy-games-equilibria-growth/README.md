@@ -24,7 +24,7 @@ An explicit c_n, a rate of convergence, n growing with d, non-Gaussian payoffs, 
 
 - [proof.md](proof.md): the proof, step by step, with labels and credits.
 - [lean/](lean/README.md): the Lean proof, which theorem covers which claim, what it leaves out, and how to build it.
-- `checks/`: numerical checks, independent of the proof. `kr.py` computes E(n,d) by quadrature of the Kac-Rice integral; `checks.py A|B|C|D|F` tests the lemmas; `mc_remark3.py` counts roots directly for independent and dependent payoffs; `neighbour.py` tests the explanation of the constant on a neighbouring ensemble. Outputs are the `log_*.txt` files (Python 3.12.5, NumPy 2.3.5; seeds in the scripts). They reproduce the source's Table 1 (n = 3, d = 2..5) and give E(3,401)/400 = 0.4737, rising towards the limit 0.5.
+- `checks/`: numerical checks, independent of the proof. `kr.py` computes E(n,d) by quadrature of the Kac-Rice integral; `checks.py A|B|C|D|F` tests the lemmas; `mc_remark3.py` counts roots directly for independent and dependent payoffs; `neighbour.py` tests the explanation of the constant on a neighbouring ensemble. Outputs are the `log_*.txt` files (Python 3.12.5, NumPy 2.3.5; seeds in the scripts). They reproduce the theoretical values in the source's Table 1 (n = 3, d = 2..5) and give E(3,401)/400 = 0.4737, rising towards the limit 0.5.
 
 ## Run the checks again
 

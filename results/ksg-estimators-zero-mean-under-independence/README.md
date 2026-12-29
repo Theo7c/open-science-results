@@ -30,7 +30,7 @@ and the two ways of reading its "only if" have different answers. So this work i
 | At every single (N, k), zero there implies independence | **false** | PROOF.md 6a, 6b; CONVERSE.md, Remark 5 |
 
 The counterexamples, and what each covers:
-- k = N-1: both estimators are zero for every law without ties. Degenerate: they then ignore the data.
+- k = N-1: both estimators are zero for every law satisfying [Assumption T](PROOF.md) (no ties, including between an x-distance and a y-distance). Degenerate: they then ignore the data.
 - N = 3, k = 1: a dependent law on two circles, both estimators zero at once. It has null spheres and no joint density in R^2 x R^2.
 - (N, k) = (4, 2) for each estimator separately, and (3, 1) for I(2): dependent laws with joint densities (computer-assisted).
 

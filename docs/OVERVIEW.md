@@ -23,7 +23,7 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 ## 4. [Dispersal in long rivers](../results/river-dispersal-no-ess/README.md)
 
 **Question:** Is there a dispersal rate that a competing population cannot invade in a river with a lethal downstream boundary?
-**Claim:** Under the particular mathematical model, if rL/α≥400, every persistent resident rate admits a competing rate that can invade.
+**Claim:** Under the particular mathematical model, if rL/α≥350, every persistent resident rate admits a competing rate that can invade.
 **Scope:** Conditional on cited standard facts; shorter rivers remain open. This addresses a non-vacuous reading of the question, not the literal version. Written proof and computer checks; no Lean proof.
 
 ## 5. [Coalescent zero-count conjecture](../results/coalescent-first-column-zeros/README.md)

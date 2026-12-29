@@ -2,6 +2,8 @@
 
 Paper only. Claims are labelled PROVED, CITED or COMPUTED. AI-written and AI-reviewed; not peer reviewed. The theorem is PROVED conditional on cited standard facts: the persistence interval and uniqueness of v_D (Speirs–Gurney, via the survey Sec. 2.2), the principal-eigenvalue variational formula, and the parabolic comparison and strong maximum principles. Reviews (29 Dec 2026): same-family first review HOLDS (Opus 5.6); different-family final review HOLDS (codex gpt-6.2-sol, medium) and its re-check HOLDS (low). This status line was updated afterwards at the publishing agent's request and has not been re-checked. Separately, the conjecture sentence in section 1 was later paraphrased; no mathematics changed.
 
+The ranges and reviews below refer to the original result. A [separate supplement](LENGTH-350.md) extends the sufficient length to 350.
+
 ## 1. Statement
 
 **Model** (Speirs-Gurney competition model; Lam, Liu & Lou survey, eq. (3.9)): on 0 < x < L,
@@ -67,7 +69,7 @@ Take D = 1.05 (so D ≠ δ), w = 6.55, φ = sin(π(ℓ-x)/w) on [ℓ-w,ℓ] and 
 
     Λ(D) >= 1 - 1/(4D) - P(δ)w/2 - Dπ²/w².
 
-P(δ) = 1/δ + √(1/δ² + 1/(3δ)) is decreasing, so the worst case is δ = 30, P(30) = (1+√11)/30 = 0.14389. The bound is then 1 - 0.23810 - 0.47123 - 0.24156 > 0.049. This is uniform in δ >= 30 and in ℓ, so it covers every persistent δ >= 30 right up to the upper endpoint. ∎
+P(δ) = 1/δ + √(1/δ² + 1/(3δ)) is decreasing, so the worst case is δ = 30, P(30) = (1+√11)/30 = 0.14389. Rounding each subtracted term up gives a lower bound of 1 - 0.23810 - 0.47124 - 0.24155 > 0.049. This is uniform in δ >= 30 and in ℓ, so it covers every persistent δ >= 30 right up to the upper endpoint. ∎
 
 ## 5. Case A: resident with δ <= 30
 

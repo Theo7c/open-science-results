@@ -1,6 +1,6 @@
 # No uninvadable persistent dispersal rate in long rivers (Speirs–Gurney competition model)
 
-*Work in progress, 29 December 2026. AI-written and AI-reviewed; not peer reviewed, and no human has checked it. Full answer to the non-vacuous interpretation of a published conjecture, for rL/α ≥ 400 only; not a disproof of the literal conjecture. No claim of novelty or priority (see the priority disclosure in [PROOF.md](PROOF.md), section 8). Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
+*Work in progress, 29 December 2026. AI-written and AI-reviewed; not peer reviewed, and no human has checked it. Negative answer to the non-vacuous interpretation of a published conjecture for rL/α ≥ 350; not a disproof of the literal conjecture. No claim of novelty or priority (see the priority disclosure in [PROOF.md](PROOF.md), section 8). Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
 
 This is an abstract theorem about a mathematical model of competing populations. It is an original proof. It gives no advice about real rivers, species, management or engineering.
 
@@ -12,11 +12,12 @@ Read literally, the conjecture is trivially true. For rates outside the persiste
 
 ## What is claimed
 
-**Label:** negative answer to the nonvacuous existence-of-optimal-dispersal interpretation of Conjecture 3, for rL/α ≥ 400 (that is: for every r, α, L > 0 with rL/α ≥ 400, no persistent dispersal rate D* makes (0, v_{D*}) globally stable against every d ≠ D*); not a disproof of the literal Conjecture 3. PROVED, conditional on cited standard facts: the persistence interval and uniqueness of the resident (Speirs–Gurney), the principal-eigenvalue variational formula, and the parabolic comparison and maximum principles.
+**Original result.** negative answer to the nonvacuous existence-of-optimal-dispersal interpretation of Conjecture 3, for rL/α ≥ 400 (that is: for every r, α, L > 0 with rL/α ≥ 400, no persistent dispersal rate D* makes (0, v_{D*}) globally stable against every d ≠ D*); not a disproof of the literal Conjecture 3. PROVED, conditional on cited standard facts: the persistence interval and uniqueness of the resident (Speirs–Gurney), the principal-eigenvalue variational formula, and the parabolic comparison and maximum principles.
 
 - **Global stability versus non-invasibility.** The conjecture asks for *global stability* of the resident-only state. Non-invasibility (no rare competitor has a positive invasion rate) is a necessary condition for global stability, not the same thing. We prove that, for every viable resident, the necessary condition fails: some rare competitor can invade. This rules out global stability for every viable resident. We do not claim that global stability and non-invasibility are equivalent.
 - **What is shown is local invasion only.** For every resident rate D in (d_low, d_high), some rare competitor with a different rate has a positive invasion rate. Global stability therefore fails. We make no claim about what happens after invasion, such as replacement or coexistence.
-- **Proof:** [PROOF.md](PROOF.md), sections 3–6.
+- **[Candidate extension to rL/α ≥ 350](LENGTH-350.md).** The same conclusion follows with a split at δ = 27. Run `python checks/check350.py` for the endpoint and sine estimates. Claude Opus 5.6 proposed the constants, Astra wrote and checked the extension, and a fresh Claude Opus 5.6 review checked the argument and interval bounds. This is AI review only.
+- **Original proof for rL/α ≥ 400.** [PROOF.md](PROOF.md), sections 3–6.
   - For δ = Dr/α² ≤ 30, a slightly faster competitor invades: the selection gradient is positive.
   - For δ ≥ 30, the competitor with rate 1.05α²/r invades at a rate of at least 0.049r.
   - Every viable D is covered.
@@ -24,7 +25,7 @@ Read literally, the conjecture is trivially true. For rates outside the persiste
 
 ## What is not claimed
 
-- Nothing for rL/α < 400. The 400 comes from the proof method and is not a threshold. Exploratory numerics in the first review suggest an uninvadable rate may exist in short rivers.
+- No conclusion for rL/α < 350. The bound is sufficient and may be improvable. Exploratory numerics in the first review suggest an uninvadable rate may exist in short rivers.
 - Nothing at the endpoints of the persistence interval.
 - Nothing about the literal conjecture, a finite downstream loss, or variable growth.
 - No novelty or priority. Four relevant full texts were not read; they are listed in PROOF.md section 8.

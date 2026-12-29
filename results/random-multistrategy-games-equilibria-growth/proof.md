@@ -112,7 +112,7 @@ By (3), (8), (10): E(n,d)/m^{N/2} → 2^{−N} Γ(n/2)π^{−n/2} · 2^{−N/2} 
 
 ## Step 7. No uniform density bound. PROVED
 
-As t → 0, K(x,y) = 1 + m² Σ x_iy_i + (terms of degree ≥ 2 in x and in y), so L(0) = m² I and f_{n,d}(0⁺) = Γ(n/2)π^{−n/2} m^N. Hence f_{n,d}(t) ≤ C m^{N/2} cannot hold with C independent of t.
+As t → 0, K(x,y) = 1 + m² Σ x_iy_i + (terms of degree ≥ 2 in x and in y), so L(0) = m² I and f_{n,d}(0⁺) = Γ(n/2)π^{−n/2} m^N. Hence f_{n,d}(t) ≤ C m^{N/2} cannot hold with C independent of both t and d.
 
 ## Step 8. Remark 3: independence is not needed. PROVED
 
@@ -141,6 +141,6 @@ Only d = 4 is clearly low (standard error about 0.0009, from the spread in log_m
 - n = 2 with the same constant: Can, Duong and Pham (2010.14198, Thm 1.2) and work cited there.
 - Malajovich and Rojas (math/0212179, Thm 3): for a bounded set U of log-variables, the expected number of real roots is at most a constant times √(vol U · mixed volume). Steps 2-3 use the same mechanism (moment map plus Cauchy-Schwarz). What is added here is (4)-(5), which makes the bound summable over all of ℝ^N, and the exact limit.
 - Malajovich (2204.06081, Thm 1.3): exact square-root scaling when the variances are a convolution power. Squared multinomials are not of that form, so it does not apply.
-- Armentano and Dedieu (2009): the count √(d₁…d_m)/2^m on the simplex for Bernstein systems whose monomial-type coefficients have *multinomial* variance (elliptic case). We read the draft of 10 March 2009, not the typeset J. Complexity version. The review 1010.3295 (Thm 2) restates it for "standard" Gaussian coefficients on the Bernstein basis, which is model (A). As printed, that would imply the E-forms (44)-(45), with constant 2^{−(n−1)}. It is a misprint: for n=3, d=3 it gives 0.5, against 0.5692 here and in the source's Table 1.
+- Armentano and Dedieu (2009): the count √(d₁…d_m)/2^m on the simplex for Bernstein systems whose monomial-type coefficients have *multinomial* variance (elliptic case). The [prior-art record](PRIOR-ART.md) reports that the typeset J. Complexity version agrees with the draft of 10 March 2009. The review 1010.3295 (Thm 2) restates it for "standard" Gaussian coefficients on the Bernstein basis, which is model (A). As printed, that would imply the E-forms (44)-(45), with constant 2^{−(n−1)}. We read this as a misprint because for n=3, d=3 it gives 0.5, against 0.5692 here and in the source's Table 1.
 - Mathis (2411.11345, Thm A): for iid Gaussian exponential sums with arbitrary variances, the expected number of solutions is exactly a Riemannian volume of the Newton polytope, via a moment map. This covers model (A) as an identity and is the same structure as (3) with Step 2. We found no large-d limit for squared multinomial variances there.
 - Kazarnovskii (2404.07596, 2510.10301, 2601.01458): expected root counts as mixed volumes of ellipsoids, including an asymptotic for Laurent polynomials with expanding ball spectra. We found neither this model nor this limit there; of the first two only the abstracts were read.

@@ -17,7 +17,7 @@ Benassi, Lees and Ueltschi, [arXiv:1510.03215](https://arxiv.org/abs/1510.03215)
 **Yes, for inequality (8).** Write S for the spin, σ = S⁻¹ · (spin-S angular momentum operator), and on V_S ⊗ V_S put X± = S¹⊗1 ± 1⊗S¹ and Z± = S³⊗1 ± 1⊗S³.
 
 - **Theorem A.** For every spin S ∈ {1/2, 1, 3/2, …} and every finite word w in the four letters X₊, X₋, Z₊, −Z₋: Tr w ≥ 0. Swapping the two copies maps Pearce and Monroe's four factors onto these four letters and leaves traces unchanged, so Theorem A is their (8) for general spin. The factor 1/S only multiplies a word of length L by S⁻ᴸ > 0.
-- **Theorem B.** For a finite set of sites, each with its own spin, and H = −Σ_m (J¹_m S¹_m + J³_m S³_m) with finitely many couplings J ≥ 0 (S^i_m a product of powers of one-site spin components, so many-body couplings are allowed), at every positive temperature: the truncated correlations satisfy ⟨S¹_k ; S¹_l⟩ ≥ 0 and ⟨S¹_k ; S³_l⟩ ≤ 0, also for Schwinger (imaginary-time) functions. Hence ⟨S¹_k⟩ increases with every J¹ and decreases with every J³. Rotating about axis 1 gives the same with S² in place of S³.
+- **Theorem B.** For a finite set of sites, each with its own spin, and H = −Σ_m (J¹_m S¹_m + J³_m S³_m) with finitely many couplings J ≥ 0 (S^i_m a product of powers of one-site spin components, so many-body couplings are allowed), at every positive temperature: the truncated correlations satisfy ⟨S¹_k ; S¹_l⟩ ≥ 0 and ⟨S¹_k ; S³_l⟩ ≤ 0, also for Schwinger (imaginary-time) functions. Hence ⟨S¹_k⟩ is nondecreasing in every J¹ and nonincreasing in every J³. Rotating about axis 1 gives the same with S² in place of S³.
 - **Corollary C.** In the same setting ⟨S¹_k⟩ ≥ 0 and ⟨S³_k⟩ ≥ 0 for every product k over sites, repeated factors allowed. With Theorem B this gives the spin-S versions of Pearce and Monroe's (6) and (7).
 
 **Scope.** Every spin, every positive temperature, finite systems only. Labels in [proof.md](proof.md): Theorem A and the two lemmas PROVED; Theorem B and Corollary C PROVED given Theorem A; the doubling reduction CITED.
@@ -34,7 +34,7 @@ V_S ⊗ V_S is the space of degree-2S polynomials in four variables modulo multi
 
 - [proof.md](proof.md): the proof, with labels.
 - [lean/](lean/README.md): the Lean proof, what it covers and what it leaves out (finite systems at positive temperature; monotonicity as an order statement, not the derivative formula; not the remark that the sign in Theorem A cannot be dropped), and how to build it.
-- `checks/`: exact and numerical checks, independent of the written argument.
+- `checks/`: exact and numerical checks. The word enumeration and Gibbs scripts do not use the polynomial model tested by `sym.py` and `symmat.py`.
   - `words.py`: exact integer traces of every word of length ≤ 12 at S = 1/2, 1, 3/2, 2. No negative trace (`words_L12.txt`; the shorter first run is `words_L10.txt`).
   - `symmat.py`: the trace identity of Lemma 1 and the inequality of Lemma 2 for every word of length 8 at S = 1/2 to 5/2. No mismatch and no violation (`symmat_L8.txt`).
   - `sym.py`: the same two checks on cyclic classes of words of length ≤ 6 (≤ 5 at S = 2), in pure-Python integers (`sym_L6.txt`). `sym_core.py` holds its definitions for `symmat.py`, so these two checks share code and are not fully independent.

@@ -62,7 +62,7 @@ Finite-dimensional normed spaces, iid samples, 1 <= k <= N-1. "Null spheres" is 
 | independent => zero, every (N, k), both estimators | true, null spheres (PROOF.md, Theorem 1; independence and null spheres give its Assumption T) |
 | zero at every (N, k) => independent | true, null spheres (Theorem 2) |
 | k fixed, zero at every N > k (or infinitely many N) => independent | true: I1 with null spheres (Theorem 3), I2 with densities (Theorem 4) |
-| for every single (N, k), zero there => independent | false: k = N-1 (PROOF.md 6a, needs no ties), densities allowed, both estimators at once. At most individual settings with k < N-1 it is not settled either way |
+| for every single (N, k), zero there => independent | false: k = N-1 (PROOF.md 6a, under Assumption T), densities allowed, both estimators at once. At most individual settings with k < N-1 it is not settled either way |
 | zero at one particular (N, k) with k < N-1 => independent | (4, 2): false for each estimator, with a joint density (Remark 5, computer-assisted). (3, 1): false for I2 with a joint density (Remark 5); false for both at once with null spheres (6b); I1 with a density not settled. Otherwise not settled |
 | N fixed, zero at every k => independent | N = 2: false (6a). N = 3: false with null spheres (6a and 6b); with densities, false for I2 (k = 2 is always zero), not settled for I1. N >= 4: not settled |
 
