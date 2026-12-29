@@ -1,0 +1,6 @@
+Python 3.12.5
+baseline Kingman a4 = -1/5 (expect -1/5);  delta_1/2 a4 = -1/7 (expect -1/7)
+t = 7/50: exact zero a5,a6,a7,a9: [True, True, True, True]  a8 ~ 1.819111e-5  exact coeffs (1, r, q, rq): ['-12096704018992021/7045997818078170747', '787473651569000/7045997818078170747', '0', '0']
+   exact sign of a8 at t = 7/50: +
+t = 3/20: exact zero a5,a6,a7,a9: [True, True, True, True]  a8 ~ -6.346719e-5  exact coeffs (1, r, q, rq): ['-2800246549/1588989695583', '173883500/1588989695583', '0', '0']
+   exact sign of a8 at t = 3/20: -

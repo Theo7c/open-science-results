@@ -1,0 +1,101 @@
+python 3.12.5 argv ['verify.py']
+
+[1] baseline: known answers
+  Kingman ['1', '-1', '1/2', '-1/5', '1/14', '-1/42', '1/132', '-1/429', '1/1430']
+PASS Kingman two routes agree (Lemma 2.5 recursion vs left eigenvector) 
+PASS Kingman a1,a2,a3 = 1,-1,1/2 
+  Bolthausen-Sznitman ['1', '-1', '1/2', '-1/6', '1/24', '-1/120', '1/720', '-1/5040', '1/40320']
+PASS Bolthausen-Sznitman two routes agree (Lemma 2.5 recursion vs left eigenvector) 
+PASS Bolthausen-Sznitman a1,a2,a3 = 1,-1,1/2 
+  delta_1/2 ['1', '-1', '1/2', '-1/7', '0', '9/533', '0', '-495/82289', '0']
+PASS delta_1/2 two routes agree (Lemma 2.5 recursion vs left eigenvector) 
+PASS delta_1/2 a1,a2,a3 = 1,-1,1/2 
+PASS Kingman a4 = -1/5, psi_9=0 
+PASS Bolthausen-Sznitman psi_9=0 
+PASS delta_1/2: a5=a7=a9=0, no other zero 
+
+[2] a4 = -(l42 + l422)/(lam4-lam2)
+PASS Kingman -1/5
+PASS Bolthausen-Sznitman -1/6
+PASS delta_1/2 -1/7
+PASS random finite Lambda 0 -0.1517046871702385
+PASS random finite Lambda 1 -0.1599218531956461
+PASS random finite Lambda 2 -0.1631780841638649
+PASS random finite Lambda 3 -0.1414665898729287
+PASS random finite Lambda 4 -0.17982459073624005
+PASS random finite Xi 0 (simultaneous mergers) -0.1866450811936638
+PASS    Lemma 4.7 
+PASS random finite Xi 1 (simultaneous mergers) -0.192406463991874
+PASS    Lemma 4.7 
+PASS random finite Xi 2 (simultaneous mergers) -0.19233124444180696
+PASS    Lemma 4.7 
+PASS random finite Xi 3 (simultaneous mergers) -0.18954016883634128
+PASS    Lemma 4.7 
+PASS random finite Xi 4 (simultaneous mergers) -0.1885819994263008
+PASS    Lemma 4.7 
+
+[3] a5, a6 in h_j = int (1-x)^j Lambda  (symbolic identity)
+PASS a5 formula (-h2 + 2*h3)/(6*h2 + 8*h3)
+PASS a6 formula (2*h2*h3 - 5*h2*h4 + 4*h3**2 + h3*h4 - 5*h4**2)/((4*h3 + 5*h4)*(2*h1 + 3*h2 + 4*h3 + 5*h4))
+PASS on h3=h2/2, h4=r h2: numerator = -(10r^2+9r-4)/2 * h2^2 
+PASS r0=(sqrt241-9)/20 is the root 0.3262087348130012
+PASS 1/4 < r0 < 1/2 
+
+[4] Lambda* = x^2 (delta_{1/2+s}+delta_{1/2-s}), s^2=(sqrt241-14)/20
+PASS 0 < s^2 < 1/4 s^2=0.076208734813 atoms 0.2239407042, 0.7760592958
+PASS all Q_{k,k-1}>0, k<=12 
+PASS lambda strictly increasing 
+   a1 = 1  ~ 1
+   a2 = (-1 + 0*sqrt241)  ~ -1
+   a3 = (1/2 + 0*sqrt241)  ~ 0.5
+   a4 = (-37/188 + 1/188*sqrt241)  ~ -0.114233113318
+   a5 = (0 + 0*sqrt241)  ~ 0
+   a6 = (0 + 0*sqrt241)  ~ 0
+   a7 = (0 + 0*sqrt241)  ~ 0
+   a8 = (7344441/50890072 + -471177/50890072*sqrt241)  ~ 0.000585712261132
+   a9 = (0 + 0*sqrt241)  ~ 0
+   a10 = (6838180758393/341760663439568 + -443032295295/341760663439568*sqrt241)  ~ -0.00011566571019
+   a11 = (0 + 0*sqrt241)  ~ 0
+   a12 = (-16579749960197466483184987/263860960221566918654935162 + 1068435992888763567014285/263860960221566918654935162*sqrt241)  ~ 2.59115451334e-05
+PASS eigenvector route agrees 
+PASS U a = e1 re-multiplied 
+PASS zeros exactly at 5,6,7,9,11 up to 12 
+   n=3: psi=0, conjectured bound=0, ok
+   n=4: psi=0, conjectured bound=0, ok
+   n=5: psi=1, conjectured bound=1, ok
+   n=6: psi=2, conjectured bound=1, VIOLATED
+   n=7: psi=3, conjectured bound=2, VIOLATED
+   n=8: psi=3, conjectured bound=2, VIOLATED
+   n=9: psi=4, conjectured bound=3, VIOLATED
+   n=10: psi=4, conjectured bound=3, VIOLATED
+   n=11: psi=5, conjectured bound=4, VIOLATED
+   n=12: psi=5, conjectured bound=4, VIOLATED
+PASS violated for each 6<=n<=12 
+
+[5] scout's atoms, Lambda weights (w1,w2,1), exact in Q(sqrt241)
+PASS weights positive (2695/7983 + -50/2661*sqrt241) ~0.04589425; (-13509/28384 + 225/7096*sqrt241) ~0.01630345
+   a = ['1', '-1', '0.5', '-0.122698', '0', '0', '0.00173027', '8.71584e-05']
+PASS all Q_{k,k-1}>0 
+PASS zeros exactly {5,6} up to 8 (not symmetric: a7 != 0) 
+
+[6] symmetric mu: odd zeros; asymmetric control
+PASS random symmetric mu 0: zeros exactly 5,7,9,11 
+PASS    N-eigenvalue: lam3 = |mu|/2 
+PASS random symmetric mu 1: zeros exactly 5,7,9,11 
+PASS    N-eigenvalue: lam3 = |mu|/2 
+PASS random symmetric mu 2: zeros exactly 5,7,9,11 
+PASS    N-eigenvalue: lam3 = |mu|/2 
+PASS random symmetric mu 3: zeros exactly 5,7,9,11 
+PASS    N-eigenvalue: lam3 = |mu|/2 
+PASS asymmetric two-atom control: no zeros up to 11 ['1', '-1', '0.5', '-0.146', '0.0105', '0.00892', '-0.00151', '-0.00146', '0.000361', '0.000383', '-0.000126']
+
+[7] mu_t = (p/t-weighted): atoms 1/2, 1/2+-sqrt t with E_nu sigma^2 = v; sign change of a8
+PASS t=7/50: weights positive 
+   t=7/50: a8 = (-12096704018992021/7045997818078170747 + 787473651569000/7045997818078170747*sqrt241) ~ 1.81911e-05; zeros [5, 6, 7, 9]
+PASS    zeros exactly 5,6,7,9 up to 9 
+PASS t=3/20: weights positive 
+   t=3/20: a8 = (-2800246549/1588989695583 + 173883500/1588989695583*sqrt241) ~ -6.34672e-05; zeros [5, 6, 7, 9]
+PASS    zeros exactly 5,6,7,9 up to 9 
+PASS a8 changes sign on t in [14/100,15/100] [1, -1]
+
+ALL PASS
