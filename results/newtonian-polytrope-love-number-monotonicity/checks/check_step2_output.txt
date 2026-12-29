@@ -1,0 +1,1 @@
+n values 14 U values 57 violations 0 smallest relative drop 9.03e-05

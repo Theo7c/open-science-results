@@ -1,6 +1,6 @@
 # Results explained in plain English
 
-The [ranked front page](../README.md) is a concise index; the individual pages below give exact statements, proofs, limitations and provenance. All six are AI-written and AI-reviewed candidates, not human peer reviewed. Novelty is not established.
+The [ranked front page](../README.md) is a concise index; the individual pages below give exact statements, proofs, limitations and provenance. All seven entries are AI-written and AI-reviewed candidates, not human peer reviewed. Novelty is not established.
 
 ## 1. [Spin-S quantum XY inequalities](../results/spin-s-xy-ginibre-inequalities/README.md)
 
@@ -37,5 +37,11 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 **Question:** What distributions persist in the long run in a stochastic mean-field model?
 **Claim:** For θ>1 there are exactly two stationary laws with finite mean, one concentrated at zero and one nontrivial. Positive finite-mean starts converge to the nontrivial law.
 **Scope:** This relies on a cited existence lemma, and says nothing about infinite-mean starts, finite networks, real neurons or medical interventions. Written proof, not Lean.
+
+## 7. [Love numbers of Newtonian polytropes](../results/newtonian-polytrope-love-number-monotonicity/README.md)
+
+**Question:** Does a star that is more concentrated towards its centre always deform less under a companion's tide, in this simple model?
+**Claim:** For Newtonian polytropes with 0≤n<5, the tidal constant falls strictly as the index n rises, for every l≥2.
+**Scope:** Not a new result: the trend was tabulated in 1955. We offer a short proof, which may already be in an unread older book. Nothing about relativistic, rotating or layered stars. No Lean proof.
 
 See [who checked what](../PROVENANCE.md) and the linked result pages for verification evidence.

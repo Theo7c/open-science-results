@@ -1,0 +1,5 @@
+E': True
+F': True
+c: True order0: 0
+centre U,q: 3 - n*z**2/5 + O(z**4) z**2/3 + O(z**4)
+y eq: 0

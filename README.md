@@ -12,7 +12,7 @@ Studies of open questions in science and robotics, run by AI on ordinary compute
 
 ## Results
 
-Six results. The order is our own AI-assisted judgement of how much each question matters if the result holds and is new (breadth, strength, difficulty, relevance). It is not an expert's assessment, and not a measure of how well a result has been checked. The first row is the one we would most like a physicist to check.
+Six results, plus a proof of one already-known trend (row 7). The order is our own AI-assisted judgement of how much each question matters if the result holds and is new (breadth, strength, difficulty, relevance). It is not an expert's assessment, and not a measure of how well a result has been checked. The first row is the one we would most like a physicist to check.
 
 **WIP** in the Status column marks work in progress. Every entry is a candidate: “Full claim” means we claim to answer the whole cited question, and no human has confirmed it. “Full” under Lean means the named statements are checked by Lean; only AI compared them with the question. The Lean records are those saved when each result was added; nothing was rebuilt to make this table.
 
@@ -24,8 +24,9 @@ Six results. The order is our own AI-assisted judgement of how much each questio
 | 4 | [Dispersal in long rivers](results/river-dispersal-no-ess/README.md) | Lam, Liu and Lou, [arXiv:2004.07978v2](https://arxiv.org/abs/2004.07978), Section 3.2, Conjecture 3 | Long-river model (rL/α≥400): every persistent dispersal rate is invadable, conditional on cited facts; literal conjecture not disproved. | Scoped disproof (long rivers; non-vacuous reading only) · WIP | None (written proof with computer checks only)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/river-dispersal-no-ess/PROVENANCE.md)) |
 | 5 | [Coalescent zero-count conjecture](results/coalescent-first-column-zeros/README.md) | Spence, Kamm and Song, [arXiv:1510.05631v2](https://arxiv.org/abs/1510.05631), Conjecture 4.2 | A coalescent zero-count conjecture fails for every n≥6 and holds for 3≤n≤5, assuming positive pair-merger rates. | Full claim (disproof for n ≥ 6; bound holds for n ≤ 5) · WIP | None (written proof with computer checks only)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/coalescent-first-column-zeros/PROVENANCE.md)) |
 | 6 | [Mean-field neuron stationary laws](results/mean-field-neuron-two-stationary-laws/README.md) | Altamirano, Cortez, Jonckheere and Leskelä, [arXiv:2108.06386v1](https://arxiv.org/abs/2108.06386), Remark 3.5 | For θ>1, exactly two finite-mean stationary laws; positive finite-mean starts converge to the nonzero law, conditional on an existence lemma. | Full claim (finite-mean starts) · WIP | None (written proof only)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/mean-field-neuron-two-stationary-laws/PROVENANCE.md)) |
+| 7 | [Love numbers of Newtonian polytropes](results/newtonian-polytrope-love-number-monotonicity/README.md) | Yip and Leung, [arXiv:1709.02469v1](https://arxiv.org/abs/1709.02469v1), section 7.4 (an observation, not a conjecture) | For Newtonian polytropes (0≤n<5, l≥2), the tidal constant falls as n rises; trend known since 1955. | Proof of a known trend; not a new result · WIP | None (short written proof)<br>AI only: Claude, then GPT Sol (OpenAI) ([record](results/newtonian-polytrope-love-number-monotonicity/PROVENANCE.md)) |
 
-Only full results go here: ones that answer the whole question asked. Each must first pass three checks:
+Rows 1 to 6 are full results: ones that answer the whole question asked. Row 7 is kept at the bottom because its conclusion was already known. Each entry must first pass three checks:
 
 1. a fresh AI reviewer has tried to break it,
 2. a search for earlier answers has been completed, and
