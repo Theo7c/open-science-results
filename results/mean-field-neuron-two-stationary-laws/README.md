@@ -33,7 +33,7 @@ The AI reviewers recomputed the stationary input rate a* numerically with their 
 - Nothing for starts or laws with infinite mean: the equation uses the mean as a rate.
 - No rate of convergence.
 - Nothing about the finite network, other firing-rate functions, or real biological systems.
-- No novelty or priority. The full text of Drogoul and Veltz (2021) was denied by a bot check and was not retried. The journal version of the source, and one citing work listed by OpenAlex, were not checked.
+- No novelty or priority. For Drogoul and Veltz (2021), no full-paper review is documented; only the abstract and indexed text were relied on. The HAL copy was denied by a bot check and was not retried. The final reviewer cited indexed text on page 3 of an author-site copy; its reply does not say whether it read more. The journal version of the source, and one citing work listed by OpenAlex, were not checked.
 - **About the explanation:** the reviewers tested the stated mechanism (a positive averaging kernel from the survival structure) on a neighbouring model that is not part of this package. Here the mechanism is offered only as the structure of the proof.
 
 ## Earlier work
