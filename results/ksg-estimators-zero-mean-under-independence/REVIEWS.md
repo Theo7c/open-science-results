@@ -1,0 +1,18 @@
+# Checks made
+
+All by AI models. **No person has reviewed any of this; nothing is formally verified.** Claude reviewers belong to the same
+model family as the author, so they are not independent of it.
+
+| Model | What it read | Result |
+|---|---|---|
+| Claude Opus 5.6 | the proof of Theorem 1 and the circle example | holds with small fixes; fixes rechecked |
+| GPT gpt-6.2-sol | the same | holds with small fixes outside the proof; rechecked (two last wording points not rechecked) |
+| Claude Opus 5.6, two reviews | the converses | hold with fixes; rechecked |
+| GPT gpt-6.2-sol | proofs, converses and Remark 5 together; reran exact.py | Theorems 1, 3 and Remark 5 hold; Theorems 2, 4 hold with fixes; rechecked |
+| Claude Opus 5.6 | later additions on assumptions (NS and ties) and the case split in Theorem 4 | holds with wording fixes; those fixes not rechecked |
+
+PROOF.md and CONVERSE.md here were assembled from the reviewed texts and those later additions. **The assembled wording
+has not itself been reviewed.** The reviewers did not check the proofs of the two cited Besicovitch theorems.
+
+## Read of the release folder (29 December 2026)
+GPT 6.2 Sol (OpenAI), low effort, separate session: holds with fixes. Theorem, converses and counterexamples hold under the stated hypotheses; checksums and the three scripts matched. Four wording and proof-detail fixes were then made; the reviewer did not re-read them. Not checked: cited sources and page references, the Besicovitch theorems, the earlier-work search.

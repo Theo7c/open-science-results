@@ -1,6 +1,6 @@
 # Results explained in plain English
 
-The [ranked front page](../README.md) is a concise index; the individual pages below give exact statements, proofs, limitations and provenance. All seven entries are AI-written and AI-reviewed candidates, not human peer reviewed. Novelty is not established.
+The [ranked front page](../README.md) is a concise index; the individual pages below give exact statements, proofs, limitations and provenance. All eight entries are AI-written and AI-reviewed candidates, not human peer reviewed. Novelty is not established.
 
 ## 1. [Spin-S quantum XY inequalities](../results/spin-s-xy-ginibre-inequalities/README.md)
 
@@ -43,5 +43,11 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 **Question:** Does a star that is more concentrated towards its centre always deform less under a companion's tide, in this simple model?
 **Claim:** For Newtonian polytropes with 0≤n<5, the tidal constant falls strictly as the index n rises, for every l≥2.
 **Scope:** Not a new result: the trend was tabulated in 1955. We offer a short proof, which may already be in an unread older book. Nothing about relativistic, rotating or layered stars. No Lean proof.
+
+## 8. [Mutual-information estimators on independent data](../results/ksg-estimators-zero-mean-under-independence/README.md)
+
+**Question:** A widely used method estimates how strongly two quantities are linked. Is its average exactly zero when they are unrelated?
+**Claim:** Yes, for both versions of the estimator, when there are no distance ties.
+**Scope:** Partial. The reverse direction holds only in stated forms and fails at some single settings. Nothing about one sample, tied data or general metric spaces. No Lean proof.
 
 See [who checked what](../PROVENANCE.md) and the linked result pages for verification evidence.

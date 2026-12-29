@@ -1,0 +1,7 @@
+reviewer (3,1) I2: I1=12/125 (+0.09600) I2=-2/125 (-0.01600); squares narrower than 0.01
+reviewer (4,2) I1: I1=-11/625 (-0.01760) I2=1/1250 (+0.00080); squares narrower than 0.009
+reviewer (4,2) I2: I1=9/1250 (+0.00720) I2=-2/125 (-0.01600); squares narrower than 0.0065
+negative.py (4,2) I1, simulated -0.01763: skipped, two offsets tie, method does not apply
+negative.py (4,2) I2, simulated -0.03021: I1=0 (+0.00000) I2=-73/2500 (-0.02920); squares narrower than 0.0005
+negative.py (3,1) I1, simulated +0.04738: I1=6/125 (+0.04800) I2=8/125 (+0.06400); squares narrower than 0.0025
+negative.py (3,1) I2, simulated +0.00015: I1=11/125 (+0.08800) I2=0 (+0.00000); squares narrower than 0.003

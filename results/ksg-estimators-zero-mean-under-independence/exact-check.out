@@ -1,0 +1,8 @@
+(3,1) I2: I1 simulated +0.09662 se 0.00042 exact +0.09600 difference +1.5 se
+(3,1) I2: I2 simulated -0.01515 se 0.00063 exact -0.01600 difference +1.3 se
+(4,2) I1: I1 simulated -0.01729 se 0.00019 exact -0.01760 difference +1.7 se
+(4,2) I1: I2 simulated +0.00090 se 0.00026 exact +0.00080 difference +0.4 se
+(4,2) I2: I1 simulated +0.00737 se 0.00018 exact +0.00720 difference +0.9 se
+(4,2) I2: I2 simulated -0.01593 se 0.00028 exact -0.01600 difference +0.3 se
+negative.py (4,2) I2: I1 simulated +0.00019 se 0.00018 exact +0.00000 difference +1.0 se
+negative.py (4,2) I2: I2 simulated -0.02911 se 0.00027 exact -0.02920 difference +0.3 se
