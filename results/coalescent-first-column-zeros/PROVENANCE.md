@@ -12,6 +12,9 @@ Every step below was done by AI models. No human mathematician or population gen
 | Re-check, round 2 | GPT-6.2 Sol (`gpt-6.2-sol`, low effort) | 52d1cd1 | HOLDS on all three; ready for the publishing gate. [reviews/recheck-round2-different-family.md](reviews/recheck-round2-different-family.md) |
 | Publishing agent's mathematical check | Lab publishing agent | b73919a | PASS |
 | Separate exact check of (D), and packaging | Claude Opus 5.5 (lab master) | this package | `checks/master_check_D.py`, written without reading the solver's code: exact zeros and exact signs of a₈ at t = 7/50 and 3/20 agree |
+| Lean formalisation, 30 December | Claude (Anthropic) | c09590aa | whole claim and (A)–(D); paintbox form of the rates. [lean/README.md](lean/README.md) |
+| Review of the Lean statements | GPT-6.2 Sol (`gpt-6.2-sol`, medium effort) | c09590aa | PASS WITH FIXES (wording; applied, not re-read). [reviews/lean-statement-review-different-family.md](reviews/lean-statement-review-different-family.md) |
+| Rebuild and kernel replay | Publishing agent (Claude) | c09590aa | passed; [lean/check.log](lean/check.log) |
 
 **Changes after the reviews, not re-checked by a different model family.** These were made for this package and change no mathematics:
 - An optional side consequence of the main result (about what the expected site frequency spectrum can reveal for one fixed measure) was left out at the publishing agent's request. It is not needed for the conjecture and is kept in the private record. The phrase "and a consequence" was dropped from the section 6 heading.

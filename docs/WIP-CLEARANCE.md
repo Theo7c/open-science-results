@@ -14,3 +14,4 @@ A row in the [front-page table](../README.md) loses **WIP** only when:
 | Row | Lean statement checked | Reviewer and source check | Change made |
 | --: | :-- | :-- | :-- |
 | 3 | `LCOAL.lcoal_full`, including `isLaw`, `consistent`, `inequality` and `equalityCase` | GPT 6.2 Sol (OpenAI); read Sections 2 and 8 of the source directly; saved build hashes match the Lean files; Lean not rerun | claim reworded |
+| 5 | `XiZeros.conjecture_holds_small` and `XiZeros.conjecture_fails` | GPT 6.2 Sol (OpenAI); read the relevant arXiv v2 sections and Schweinsberg's rate formula; rebuilt and replayed before publication | rates disclosed as paintbox form; status cell says 3≤n≤5 |

@@ -1,6 +1,6 @@
 # The Spence–Kamm–Song zero-count conjecture for Ξ-coalescents: true for 3 ≤ n ≤ 5, false for every n ≥ 6
 
-*Work in progress, 29 December 2026. AI-written and AI-reviewed; not peer reviewed, and no human has checked it. Full answer to the conjecture as stated in arXiv v2. No claim of novelty or priority (see the priority disclosure in [PROOF.md](PROOF.md), section 7). Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
+*30 December 2026. AI-written and AI-reviewed; not peer reviewed, and no human has checked it. Full answer to the conjecture as stated in arXiv v2. No claim of novelty or priority (see the priority disclosure in [PROOF.md](PROOF.md), section 7). Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
 
 This is an abstract theorem about a mathematical model (coalescent processes). It uses synthetic mathematical measures only. It uses no genetic data and says nothing about any real population.
 
@@ -20,6 +20,10 @@ Jeffrey P. Spence, John A. Kamm and Yun S. Song, "The site frequency spectrum fo
 
 The exact certificate covers what it says: exact zeros and nonzero values of a finite number of entries, and exact signs at two points. Everything for general n rests on the written proofs (B) and (C).
 
+## Lean
+
+The bound for 3 ≤ n ≤ 5, the failure for every n ≥ 6 and claims (A) to (D) are checked by Lean, with only the standard axioms. Merger rates are defined in paintbox form; their equality with Schweinsberg's summation formula was checked outside Lean. Not everything in PROOF.md is formalised: see [lean/README.md](lean/README.md).
+
 ## What is not claimed
 
 - Nothing about the largest possible zero count for n ≥ 10, or about closed forms of a₅ and a₆ for general Ξ.
@@ -37,6 +41,7 @@ The exact certificate covers what it says: exact zeros and nonzero values of a f
 
 - [PROOF.md](PROOF.md): statement, proofs, exact checks, limits, priority disclosure.
 - [checks/](checks/): exact-arithmetic scripts and their raw output.
-- [reviews/](reviews/): the four AI review replies, lightly redacted (see each header).
+- [lean/](lean/): Lean proofs, statements and build record.
+- [reviews/](reviews/): the five AI review replies, lightly redacted (see each header).
 - [PROVENANCE.md](PROVENANCE.md): who did what, with exact models and commits.
 - SHA256SUMS: hashes of every other file.

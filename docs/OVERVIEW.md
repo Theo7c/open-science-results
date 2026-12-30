@@ -30,7 +30,7 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 
 **Question:** Can a proposed bound on zero entries in a matrix arising from an ancestry model always hold?
 **Claim:** The bound holds for sample sizes three to five, but explicit two-atom Λ-coalescents contradict it for every size six or more (in the stated positive pair-merger-rate class).
-**Scope:** Written mathematical proof supported by computer checks, not Lean.
+**Scope:** Both parts are checked in Lean, with merger rates in paintbox form. AI-written and AI-reviewed only.
 
 ## 6. [Mean-field neuron stationary laws](../results/mean-field-neuron-two-stationary-laws/README.md)
 

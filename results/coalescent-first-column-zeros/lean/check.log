@@ -1,0 +1,40 @@
+Rebuild from these sources on 30 December 2026, filtered to the result lines (warnings omitted).
+A line 'replay M' means leanchecker ran on XiZeros.M; the script stops at the first failure.
+
+START 2026-12-30T22:43:01Z build, axiom printout, kernel replay
+Build completed successfully (8924 jobs).
+Build completed successfully (8925 jobs).
+Build completed successfully (8926 jobs).
+Build completed successfully (8927 jobs).
+Build completed successfully (8928 jobs).
+Build completed successfully (8929 jobs).
+Build completed successfully (8930 jobs).
+Build completed successfully (8931 jobs).
+Build completed successfully (8933 jobs).
+'XiZeros.Good.exists_factor' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.Good.factor_inv' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.Xi.good' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.Xi.lam_succ' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.a_four' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.a_four_neg' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.claim_A' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.conjecture_holds_small' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.claim_B' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.a_five_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.a_six_formula' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.XiStar_inClass' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.a_six_star' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.claim_C' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.conjecture_fails' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.psi_six_seven' depends on axioms: [propext, Classical.choice, Quot.sound]
+'XiZeros.claim_D' depends on axioms: [propext, Classical.choice, Quot.sound]
+replay Defs
+replay Factor
+replay Paintbox
+replay PartA
+replay Lambda
+replay PartB
+replay PartC
+replay PartD
+ALL OK
+END 2026-12-30T22:47:19Z exit 0
