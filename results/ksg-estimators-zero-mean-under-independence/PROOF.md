@@ -1,6 +1,6 @@
 # Proofs: independent data give a mean of zero
 
-Hand proofs written by an AI model; not reviewed by any person; not formally verified. The conjecture and the estimators are
+Hand proofs written by an AI model; not reviewed by any person. This text is not itself formally verified; Theorem 1's mean-zero result and Corollary 2 have a separate Lean proof (lean/README.md). The conjecture and the estimators are
 due to Kraskov, Stögbauer and Grassberger. Labels: PROVED, CITED, GAP. Sections 1 to 3 are Theorem 1; section 6 shows where
 the converse fails. The converses that do hold are in CONVERSE.md.
 

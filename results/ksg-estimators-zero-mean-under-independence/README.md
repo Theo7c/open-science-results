@@ -1,6 +1,6 @@
 # Are the Kraskov–Stögbauer–Grassberger mutual-information estimators exactly zero on average for independent data?
 
-*AI-written, checked by AI reviewers only. No human peer review and no formal (Lean) verification. No claim of novelty.*
+*AI-written, checked by AI reviewers only. No human peer review. Part of the result is checked in Lean: Theorem 1's mean-zero result and Corollary 2 ([record](lean/README.md)). The converses and counterexamples are not. No claim of novelty.*
 
 ## Short answer
 **Yes (the main result).** Take N independent, identically distributed points (x_i, y_i), with x and y in finite-dimensional
@@ -40,6 +40,7 @@ law with a joint density, at any k < N-1; I(1) at (3, 1) with a density. The tab
 **Not covered:** tied data; general metric spaces (the paper mentions them); more than two variables; rates; variance.
 
 ## Files
+- lean/: Lean proof of the mean-zero result and Corollary 2 only.
 - PROOF.md: Theorem 1, Corollary 2, hand checks, the two hand counterexamples.
 - CONVERSE.md: Theorems 2 to 4 and Remark 5.
 - PRIOR-WORK.md: what was searched and read, and what was not.

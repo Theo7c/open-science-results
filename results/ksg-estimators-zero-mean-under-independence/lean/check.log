@@ -1,0 +1,21 @@
+Rebuild from these sources on 30 December 2026, filtered to the result lines (style warnings omitted).
+
+START 2026-12-30T13:14:22Z slot 2 limit 30m: lake build SB10
+info: SB10/Axioms.lean:3:0: 'SB10.corollary2_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SB10/Axioms.lean:4:0: 'SB10.corollary2_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SB10/Axioms.lean:5:0: 'SB10.theorem1_first' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SB10/Axioms.lean:6:0: 'SB10.theorem1_second' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SB10/Axioms.lean:7:0: 'SB10.theorem1_densities' depends on axioms: [propext, Classical.choice, Quot.sound]
+info: SB10/Axioms.lean:8:0: 'SB10.exists_noTiesCross' depends on axioms: [propext, Classical.choice, Quot.sound]
+Build completed successfully (8931 jobs).
+END 2026-12-30T13:15:28Z exit 0
+
+Kernel replay with leanchecker, one module at a time.
+
+START 2026-12-30T13:16:00Z slot 1 limit 20m: bash -c for m in Defs Core Shuffle Independent NoTies; do lake env leanchecker SB10.$m; echo "SB10.$m leanchecker exit $?"; done
+SB10.Defs leanchecker exit 0
+SB10.Core leanchecker exit 0
+SB10.Shuffle leanchecker exit 0
+SB10.Independent leanchecker exit 0
+SB10.NoTies leanchecker exit 0
+END 2026-12-30T13:17:21Z exit 0

@@ -1,6 +1,6 @@
 # Checks made
 
-All by AI models. **No person has reviewed any of this; nothing is formally verified.** Claude reviewers belong to the same
+All by AI models. **No person has reviewed any of this.** Only Theorem 1's mean-zero result and Corollary 2 are checked in Lean (lean/README.md). Claude reviewers belong to the same
 model family as the author, so they are not independent of it.
 
 | Model | What it read | Result |
@@ -15,3 +15,7 @@ PROOF.md and CONVERSE.md here were assembled from the reviewed texts and those l
 
 ## Read of the release folder (29 December 2026)
 GPT 6.2 Sol (OpenAI), low effort, separate session: holds with fixes. Theorem, converses and counterexamples hold under the stated hypotheses; checksums and the three scripts matched. Four wording and proof-detail fixes were then made; the reviewer did not re-read them. Not checked: cited sources and page references, the Besicovitch theorems, the earlier-work search.
+
+## Lean statements (30 December 2026)
+GPT 6.2 Sol (OpenAI), low effort, separate session: the five Lean statements match the mean-zero result of Theorem 1, its
+marginal-density case and Corollary 2; pass with wording and build-instruction fixes, not re-read. The converses are not in Lean.
