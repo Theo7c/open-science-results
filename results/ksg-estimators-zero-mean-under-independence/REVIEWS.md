@@ -1,6 +1,6 @@
 # Checks made
 
-All by AI models. **No person has reviewed any of this.** Only Theorem 1's mean-zero result and Corollary 2 are checked in Lean (lean/README.md). Claude reviewers belong to the same
+All by AI models. **No person has reviewed any of this.** Lean covers Theorem 1's mean-zero result, Corollary 2, two counterexamples and Theorem 2 with its corollary (lean/README.md). Claude reviewers belong to the same
 model family as the author, so they are not independent of it.
 
 | Model | What it read | Result |
@@ -19,3 +19,9 @@ GPT 6.2 Sol (OpenAI), low effort, separate session: holds with fixes. Theorem, c
 ## Lean statements (30 December 2026)
 GPT 6.2 Sol (OpenAI), low effort, separate session: the five Lean statements match the mean-zero result of Theorem 1, its
 marginal-density case and Corollary 2; pass with wording and build-instruction fixes, not re-read. The converses are not in Lean.
+
+## Lean converses and counterexamples (31 December 2026)
+GPT 6.2 Sol (OpenAI), medium effort, separate session, statement review (no Lean build): pass with one wording fix, applied to the
+front-page row and not re-read. The definitions match the paper; the new theorems prove dependence, absence of ties and genuine
+(integrable) means; no `sorry`, `native_decide` or added axiom. The fixed-k results and Remark 5 stay paper only. The publisher
+separately rebuilt the sources and replayed all ten modules (lean/check.log).

@@ -28,8 +28,7 @@ noncomputable def nX (k : ℕ) (a b : Fin n → ℝ) : ℕ := #{j | a j < kth k 
 /-- Estimator 1: the same for Y. -/
 noncomputable def nY (k : ℕ) (a b : Fin n → ℝ) : ℕ := #{j | b j < kth k (joint a b)}
 
-/-- The `k` nearest neighbours in the joint distance: every point within the `k`-th joint distance,
-so exactly `k` points when the joint distances are distinct. -/
+/-- The `k` nearest neighbours in the joint distance. -/
 noncomputable def nbrs (k : ℕ) (a b : Fin n → ℝ) : Finset (Fin n) :=
   {j | joint a b j ≤ kth k (joint a b)}
 

@@ -1,6 +1,6 @@
 # Are the Kraskov–Stögbauer–Grassberger mutual-information estimators exactly zero on average for independent data?
 
-*AI-written, checked by AI reviewers only. No human peer review. Part of the result is checked in Lean: Theorem 1's mean-zero result and Corollary 2 ([record](lean/README.md)). The converses and counterexamples are not. No claim of novelty.*
+*AI-written, checked by AI reviewers only. No human peer review. Lean proves Theorem 1's mean-zero result, Corollary 2, the counterexamples at k = N-1 and at N = 3, k = 1, and Theorem 2 with its corollary ([record](lean/README.md)). The fixed-k converses (Theorems 3 and 4), Corollary 2 of CONVERSE.md and Remark 5 are paper proofs only. No claim of novelty.*
 
 ## Short answer
 **Yes (the main result).** Take N independent, identically distributed points (x_i, y_i), with x and y in finite-dimensional
@@ -26,13 +26,13 @@ and the two ways of reading its "only if" have different answers. So this work i
 | Reading | Answer | Where |
 |---|---|---|
 | Zero at every (N, k) implies independence, for each estimator | true, with null spheres | CONVERSE.md, Theorem 2 |
-| Fixed k, zero for infinitely many N implies independence | true: I(1) with null spheres, I(2) when X and Y have densities | Theorems 3, 4 |
+| Fixed k, zero for infinitely many N implies independence | true: I(1) with null spheres, I(2) when X and Y have densities (paper only) | Theorems 3, 4 |
 | At every single (N, k), zero there implies independence | **false** | PROOF.md 6a, 6b; CONVERSE.md, Remark 5 |
 
 The counterexamples, and what each covers:
 - k = N-1: both estimators are zero for every law satisfying [Assumption T](PROOF.md) (no ties, including between an x-distance and a y-distance). Degenerate: they then ignore the data.
 - N = 3, k = 1: a dependent law on two circles, both estimators zero at once. It has null spheres and no joint density in R^2 x R^2.
-- (N, k) = (4, 2) for each estimator separately, and (3, 1) for I(2): dependent laws with joint densities (computer-assisted).
+- (N, k) = (4, 2) for each estimator separately, and (3, 1) for I(2): dependent laws with joint densities (computer-assisted, not in Lean).
 
 **Not settled:** most other single settings with k < N-1; one fixed N >= 4 with every k; both estimators zero at once, for one
 law with a joint density, at any k < N-1; I(1) at (3, 1) with a density. The table in CONVERSE.md gives the detail.
@@ -40,7 +40,7 @@ law with a joint density, at any k < N-1; I(1) at (3, 1) with a density. The tab
 **Not covered:** tied data; general metric spaces (the paper mentions them); more than two variables; rates; variance.
 
 ## Files
-- lean/: Lean proof of the mean-zero result and Corollary 2 only.
+- lean/: Lean proof of the mean-zero result, Corollary 2, two counterexamples and Theorem 2 with its corollary.
 - PROOF.md: Theorem 1, Corollary 2, hand checks, the two hand counterexamples.
 - CONVERSE.md: Theorems 2 to 4 and Remark 5.
 - PRIOR-WORK.md: what was searched and read, and what was not.

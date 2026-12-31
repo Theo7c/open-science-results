@@ -15,3 +15,7 @@ A row in the [front-page table](../README.md) loses **WIP** only when:
 | --: | :-- | :-- | :-- |
 | 3 | `LCOAL.lcoal_full`, including `isLaw`, `consistent`, `inequality` and `equalityCase` | GPT 6.2 Sol (OpenAI); read Sections 2 and 8 of the source directly; saved build hashes match the Lean files; Lean not rerun | claim reworded |
 | 5 | `XiZeros.conjecture_holds_small` and `XiZeros.conjecture_fails` | GPT 6.2 Sol (OpenAI); read the relevant arXiv v2 sections and Schweinsberg's rate formula; rebuilt and replayed before publication | rates disclosed as paintbox form; status cell says 3≤n≤5 |
+
+## 31 December 2026, row 8
+
+The row was narrowed to what Lean proves: the mean-zero result, the converse at every (N, k), and failure at k = N−1 and at N = 3, k = 1. GPT 6.2 Sol (OpenAI) compared the statements with the source and passed them with a wording fix, since made and not re-read ([record](../results/ksg-estimators-zero-mean-under-independence/REVIEWS.md)). All ten modules were rebuilt and replayed before publication. The fixed-k converses and Remark 5 remain in the notes as paper proofs and are not claimed in the row.

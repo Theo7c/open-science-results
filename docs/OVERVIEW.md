@@ -48,6 +48,6 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 
 **Question:** A widely used method estimates how strongly two quantities are linked. Is its average exactly zero when they are unrelated?
 **Claim:** Yes, for both versions of the estimator, when there are no distance ties.
-**Scope:** Partial. The reverse direction holds only in stated forms and fails at some single settings. Nothing about one sample, tied data or general metric spaces. Lean checks the zero-average result, not the reverse direction.
+**Scope:** Partial. The reverse direction holds only in stated forms and fails at some single settings. Nothing about one sample, tied data or general metric spaces. Lean checks the zero-average result, the converse when the average is zero at every sample size and neighbour number, and two settings where it fails; not the fixed-neighbour-number converses.
 
 See [who checked what](../PROVENANCE.md) and the linked result pages for verification evidence.
