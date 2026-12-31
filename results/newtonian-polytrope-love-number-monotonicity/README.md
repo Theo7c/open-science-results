@@ -1,6 +1,6 @@
 # The tidal Love number of a Newtonian polytrope falls as the index rises
 
-*Work in progress, 29 December 2026. AI-written and AI-reviewed; not peer reviewed, no human has checked it, and there is no Lean proof. No claim of novelty or priority. Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
+*31 December 2026. AI-written and AI-reviewed; not peer reviewed, and no human has checked it. The comparison is [proved in Lean](lean/README.md) for given Lane–Emden solutions; their general existence is cited. No claim of novelty or priority. Research coordinated by Theo7c. See [provenance](PROVENANCE.md). Text CC BY 4.0, code Apache 2.0.*
 
 **The trend is long known.** Brooker and Olle (MNRAS 115, 101, 1955) tabulated it. We claim no new fact and no novelty.
 What follows is a short argument for it. The argument is elementary and may already be in an older book.
@@ -52,7 +52,8 @@ literature on Emden-Fowler equations. INSPIRE was not searched. Any of these cou
 
 ## Files
 
-- [PROOF.md](PROOF.md): the proof, with corollaries.
+- [PROOF.md](PROOF.md): the proof, with corollaries (the corollaries are not in Lean).
+- [lean/](lean/README.md): Lean proof of the comparison.
 - [checks/](checks/): three scripts and their output (numerical and symbolic support; the proof does not use them). Python with numpy, scipy and sympy; run from that folder, e.g. `python check.py`.
 - [reviews/](reviews/): the five AI review records.
 - [PRIOR-ART.md](PRIOR-ART.md), [PROVENANCE.md](PROVENANCE.md), SHA256SUMS.

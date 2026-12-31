@@ -1,0 +1,34 @@
+Rebuild and kernel replay from these sources before publication, 31 December 2026 UTC (result lines only).
+
+== Basic 03:45:14
+== Centre 03:45:20
+== Structure 03:45:26
+== Compare 03:45:34
+== Radau 03:45:42
+== Main 03:45:49
+== Existence 03:45:53
+== Complete 03:46:03
+== Examples 03:46:07
+'Row7.apsidal_strictly_falls' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.apsidal_strictAntiOn' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.surface_value' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.apsidal_strictly_falls'' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.LaneEmden.radau_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.radau_exists' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.laneEmden_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.laneEmden_one' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.one_below_zero' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.radau_uniform' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.U_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.Q_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Row7.apsidal_lt' depends on axioms: [propext, Classical.choice, Quot.sound]
+== leanchecker Basic 03:46:19
+== leanchecker Centre 03:46:25
+== leanchecker Structure 03:46:31
+== leanchecker Compare 03:46:36
+== leanchecker Radau 03:46:42
+== leanchecker Main 03:46:48
+== leanchecker Existence 03:46:53
+== leanchecker Complete 03:46:58
+== leanchecker Examples 03:47:04
+ALL OK 03:47:10

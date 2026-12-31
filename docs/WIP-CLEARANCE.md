@@ -19,3 +19,7 @@ A row in the [front-page table](../README.md) loses **WIP** only when:
 ## 31 December 2026, row 8
 
 The row was narrowed to what Lean proves: the mean-zero result, the converse at every (N, k), and failure at k = N−1 and at N = 3, k = 1. GPT 6.2 Sol (OpenAI) compared the statements with the source and passed them with a wording fix, since made and not re-read ([record](../results/ksg-estimators-zero-mean-under-independence/REVIEWS.md)). All ten modules were rebuilt and replayed before publication. The fixed-k converses and Remark 5 remain in the notes as paper proofs and are not claimed in the row.
+
+## 31 December 2026, row 7
+
+The row now states exactly what Lean proves: the comparison for any two Lane–Emden solutions with finite first zeros. That such solutions exist is a cited classical fact and is not claimed by the row. GPT 6.2 Sol (OpenAI) compared definitions and theorems with the written proof and passed them with fixes, since made and not re-read ([record](../results/newtonian-polytrope-love-number-monotonicity/PROVENANCE.md)). All nine modules were rebuilt and replayed before publication ([build record](../results/newtonian-polytrope-love-number-monotonicity/lean/check.log)).

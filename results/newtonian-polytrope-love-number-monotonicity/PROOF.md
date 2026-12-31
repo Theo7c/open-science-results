@@ -54,8 +54,8 @@ Let d = eta_n - eta_m. Subtracting,
 
     x d' = -A d + S,   A = eta_n+eta_m-1+2U_n,   S = 2(U_m-U_n)(eta_m+1) > 0 on (0,1).
 
-A -> 2l+1 > 0 at x=0, so the integrating factor I(x) = exp(int_{x0}^x A dx'/x'), x0 fixed in (0,1), behaves like x^(2l+1) and I d -> 0 at the centre
-(d -> 0 there). (For y the coefficient also tends to 2l+1.) So d(1) = I(1)^(-1) int_0^1 I S dx/x > 0. The function (l+1-eta)/(2(l+eta)) is strictly decreasing for
+A -> 2l+1 > 0 at x=0, so the integrating factor I(x) = exp(int_{x0}^x A dx'/x'), x0 fixed in (0,1), satisfies I(x) = O(x^c) near the centre for some c > 0 (take A >= c > 0 there), so I d -> 0 at the centre
+(d -> 0 there) and the integral of I S dx/x converges. (For y the coefficient also tends to 2l+1.) So d(1) = I(1)^(-1) int_0^1 I S dx/x > 0. The function (l+1-eta)/(2(l+eta)) is strictly decreasing for
 eta > -l, so k_l(n) < k_l(m). For m = 0 the interior solution is eta = l-2. The linear
 equation for h has bounded coefficients near R, so h and h' match continuously through the density step. The exterior logarithmic derivative used in the apsidal
 formula is then R h'/h = l-3, giving k_l(0) = 3/(4(l-1)), so k2(0) = 3/4, the usual value. QED

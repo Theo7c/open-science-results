@@ -42,7 +42,7 @@ The [ranked front page](../README.md) is a concise index; the individual pages b
 
 **Question:** Does a star that is more concentrated towards its centre always deform less under a companion's tide, in this simple model?
 **Claim:** For Newtonian polytropes with 0≤n<5, the tidal constant falls strictly as the index n rises, for every l≥2.
-**Scope:** Not a new result: the trend was tabulated in 1955. We offer a short proof, which may already be in an unread older book. Nothing about relativistic, rotating or layered stars. No Lean proof.
+**Scope:** Not a new result: the trend was tabulated in 1955. We offer a short proof, which may already be in an unread older book. Nothing about relativistic, rotating or layered stars. Lean proves the comparison for given Lane–Emden solutions; their general existence is cited.
 
 ## 8. [Mutual-information estimators on independent data](../results/ksg-estimators-zero-mean-under-independence/README.md)
 
