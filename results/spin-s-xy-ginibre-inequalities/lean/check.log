@@ -1,0 +1,38 @@
+Rebuild of these sources before the work-in-progress mark was removed, 31 December 2026 UTC (result lines only).
+All 16 modules under XYGIN/ compiled and were replayed one at a time by leanchecker. A final extra call on the import-only root 'XYGIN', which
+replays everything at once, was stopped by the 3 GB memory limit; it adds no module.
+
+== XYGIN.Defs 11:51:00
+== XYGIN.Exact 11:51:05
+== XYGIN.Poly 11:51:10
+== XYGIN.PTrace 11:51:16
+== XYGIN.OneSpin 11:51:22
+== XYGIN.Rep 11:51:28
+== XYGIN.RepTrace 11:51:36
+== XYGIN.Canon 11:51:42
+== XYGIN.Site 11:51:52
+== XYGIN.SpinRel 11:52:00
+== XYGIN.Tens 11:52:05
+== XYGIN.Cone 11:52:11
+== XYGIN.Pairs 11:52:16
+== XYGIN.Gibbs 11:52:22
+== XYGIN.Main 11:52:26
+'XYGIN.xygin_full' depends on axioms: [propext, Classical.choice, Quot.sound]
+== XYGIN.Tests 11:52:32
+== XYGIN 11:52:36
+== leanchecker XYGIN.Defs 11:52:40
+== leanchecker XYGIN.Exact 11:52:46
+== leanchecker XYGIN.Poly 11:52:51
+== leanchecker XYGIN.PTrace 11:52:56
+== leanchecker XYGIN.OneSpin 11:53:02
+== leanchecker XYGIN.Rep 11:53:08
+== leanchecker XYGIN.RepTrace 11:53:13
+== leanchecker XYGIN.Canon 11:53:19
+== leanchecker XYGIN.Site 11:53:25
+== leanchecker XYGIN.SpinRel 11:53:30
+== leanchecker XYGIN.Tens 11:53:36
+== leanchecker XYGIN.Cone 11:53:41
+== leanchecker XYGIN.Pairs 11:53:47
+== leanchecker XYGIN.Gibbs 11:53:52
+== leanchecker XYGIN.Main 11:53:58
+== leanchecker XYGIN.Tests 11:54:03

@@ -1,6 +1,6 @@
 # Growth of the expected number of internal equilibria in random multi-strategy games
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. The five claims below are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the written theorem. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. The five claims below are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the written theorem. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 
@@ -12,9 +12,9 @@ The number of strategies n ≥ 2 is fixed and the number of players d grows. For
 
 1. E(n,d) / ((d−1)/2)^{(n−1)/2} → 1 as d → ∞. The sharp constant 2^{−(n−1)/2} goes beyond what was conjectured.
 2. c_n (d−1)^{(n−1)/2} ≤ E(n,d) ≤ √n (e√n)^{(n−1)/2} (d−1)^{(n−1)/2} for all d ≥ 2, with some c_n > 0 (not explicit), which gives eq. 44 for E and the stronger eq. 45.
-3. The density form holds at each fixed point t ∈ (0,∞)^{n−1}, with an explicit limit. It is false uniformly in t.
+3. The density form holds at each fixed point t ∈ (0,∞)^{n−1}, with an explicit limit. No constant C independent of t and d bounds f_{n,d}(t) above by C (d−1)^{(n−1)/2} throughout the positive orthant for all d ≥ 2.
 4. The rescaled expected distribution of equilibria on the simplex tends to Dirichlet(½,…,½).
-5. Remark 3: when all payoffs are independent Gaussian with a common mean and variance, the payoff differences are dependent, yet the law of the equilibrium set is exactly that of the independent model, for every n and d.
+5. Remark 3: for independent Gaussian payoff entries indexed by focal strategy and opponent composition, with a common mean and strictly positive variance, both models give the same distribution for the number of equilibria in every Borel set, for every n ≥ 2 and d ≥ 2. Every nonnegative functional of the equilibrium set that is almost-everywhere measurable in model (A) has the same expectation in both models. For n ≥ 3, payoff differences for different focal strategies at the same composition are dependent because they share a baseline payoff.
 
 ## What is not claimed
 

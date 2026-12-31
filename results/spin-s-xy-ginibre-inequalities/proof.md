@@ -1,6 +1,6 @@
 # One-site positivity for every spin, and the spin-S XY Ginibre inequalities
 
-**Status.** Work in progress, AI-written and AI-reviewed; no human has checked it, and no novelty or priority is claimed. This proves inequality (8) of Pearce and Monroe (1979, doi:10.1088/0305-4470/12/7/005), which they conjectured for general spin s on p. L177. Hence ⟨S¹⟩ ≥ 0, ⟨S³⟩ ≥ 0 and the Ginibre-type inequalities ⟨S¹;S¹⟩ ≥ 0 and ⟨S¹;S³⟩ ≤ 0 for truncated correlations hold for the ferromagnetic spin-S quantum XY model at every positive temperature on finite systems, including many-body couplings. The reduction is due to Ginibre, Pearce–Monroe and Benassi–Lees–Ueltschi.
+**Status.** AI-written and AI-reviewed; no human has checked it, and no novelty or priority is claimed. This proves inequality (8) of Pearce and Monroe (1979, doi:10.1088/0305-4470/12/7/005), which they conjectured for general spin s on p. L177. Hence ⟨S¹⟩ ≥ 0, ⟨S³⟩ ≥ 0 and the Ginibre-type inequalities ⟨S¹;S¹⟩ ≥ 0 and ⟨S¹;S³⟩ ≤ 0 for truncated correlations hold for the ferromagnetic spin-S quantum XY model at every positive temperature on finite systems, including many-body couplings. The reduction is due to Ginibre, Pearce–Monroe and Benassi–Lees–Ueltschi.
 
 Credit: Pearce-Monroe (1979) reduce the
 inequalities to one-site trace positivity and conjecture it for spin s; Ginibre (1970) the doubling;

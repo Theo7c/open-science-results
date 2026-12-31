@@ -1,6 +1,6 @@
 # Ginibre-type inequalities for the spin-S quantum XY model
 
-*Work in progress, 28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof. Inequality (8) for every spin and the finite-system correlation and monotonicity results are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the published question. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
+*28 December 2026. AI-written and AI-reviewed. Not peer reviewed; novelty and priority are not established. No human has checked the proof. Inequality (8) for every spin and the finite-system correlation and monotonicity results are [proved in Lean](lean/README.md), but only AI models, no human, compared the Lean statements with the published question. Research coordinated by Theo Coates (Theo7c). See [provenance](PROVENANCE.md) and [prior art](PRIOR-ART.md). Text CC BY 4.0, code Apache 2.0.*
 
 ## The published question
 

@@ -23,3 +23,11 @@ The row was narrowed to what Lean proves: the mean-zero result, the converse at 
 ## 31 December 2026, row 7
 
 The row now states exactly what Lean proves: the comparison for any two Lane–Emden solutions with finite first zeros. That such solutions exist is a cited classical fact and is not claimed by the row. GPT 6.2 Sol (OpenAI) compared definitions and theorems with the written proof and passed them with fixes, since made and not re-read ([record](../results/newtonian-polytrope-love-number-monotonicity/PROVENANCE.md)). All nine modules were rebuilt and replayed before publication ([build record](../results/newtonian-polytrope-love-number-monotonicity/lean/check.log)).
+
+## 31 December 2026, row 1
+
+Lean states and proves what the row claims. The different-family statement check against the source is by Gemini Helium (Google), which read the arXiv restatement and page images of Pearce and Monroe (1979). All 16 modules were rebuilt and replayed one at a time before the mark was removed ([record](../results/spin-s-xy-ginibre-inequalities/lean/check.log)).
+
+## 31 December 2026, row 2
+
+Lean states and proves what the row claims. The different-family statement check against the source is by GPT 6.2 Sol (OpenAI), which read arXiv v3 and asked for three wording fixes, since made and not re-read. All 25 modules were rebuilt and replayed one at a time before the mark was removed ([record](../results/random-multistrategy-games-equilibria-growth/lean/check.log)).

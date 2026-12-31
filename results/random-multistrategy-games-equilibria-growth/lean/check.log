@@ -1,0 +1,59 @@
+Rebuild of these sources before the work-in-progress mark was removed, 31 December 2026 UTC (result lines only).
+All 25 modules under DHEQ/ compiled and were replayed one at a time by leanchecker. A final extra call on the import-only root 'DHEQ', which
+replays everything at once, was stopped by the 3 GB memory limit; it adds no module.
+
+== DHEQ.Defs 11:54:18
+== DHEQ.Exp 11:54:30
+== DHEQ.Weights 11:54:37
+== DHEQ.Area 11:54:41
+== DHEQ.Gauss 11:54:46
+== DHEQ.Row 11:54:51
+== DHEQ.GammaInt 11:54:58
+== DHEQ.Kappa 11:55:02
+== DHEQ.Kac 11:55:07
+== DHEQ.KacA 11:55:14
+== DHEQ.Mean 11:55:26
+== DHEQ.Box 11:55:31
+== DHEQ.CubeBd 11:55:35
+== DHEQ.Var 11:55:40
+== DHEQ.Laplace 11:55:45
+== DHEQ.Four 11:55:52
+== DHEQ.ByParts 11:55:58
+== DHEQ.LimCov 11:56:04
+== DHEQ.Freq 11:56:09
+== DHEQ.ModelB 11:56:15
+== DHEQ.Count 11:56:21
+== DHEQ.Limit 11:56:25
+== DHEQ.Parts 11:56:29
+== DHEQ.Step7 11:56:35
+== DHEQ.Main 11:56:41
+'DHEQ.main' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DHEQ.main_step7' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DHEQ.models_agree' depends on axioms: [propext, Classical.choice, Quot.sound]
+'DHEQ.equilibria_eq_image' depends on axioms: [propext, Classical.choice, Quot.sound]
+== DHEQ 11:56:44
+== leanchecker DHEQ.Defs 11:56:48
+== leanchecker DHEQ.Exp 11:56:53
+== leanchecker DHEQ.Weights 11:56:59
+== leanchecker DHEQ.Area 11:57:04
+== leanchecker DHEQ.Gauss 11:57:10
+== leanchecker DHEQ.Row 11:57:15
+== leanchecker DHEQ.GammaInt 11:57:21
+== leanchecker DHEQ.Kappa 11:57:26
+== leanchecker DHEQ.Kac 11:57:32
+== leanchecker DHEQ.KacA 11:57:37
+== leanchecker DHEQ.Mean 11:57:43
+== leanchecker DHEQ.Box 11:57:48
+== leanchecker DHEQ.CubeBd 11:57:54
+== leanchecker DHEQ.Var 11:57:59
+== leanchecker DHEQ.Laplace 11:58:04
+== leanchecker DHEQ.Four 11:58:10
+== leanchecker DHEQ.ByParts 11:58:16
+== leanchecker DHEQ.LimCov 11:58:21
+== leanchecker DHEQ.Freq 11:58:27
+== leanchecker DHEQ.ModelB 11:58:32
+== leanchecker DHEQ.Count 11:58:38
+== leanchecker DHEQ.Limit 11:58:43
+== leanchecker DHEQ.Parts 11:58:48
+== leanchecker DHEQ.Step7 11:58:54
+== leanchecker DHEQ.Main 11:59:00
